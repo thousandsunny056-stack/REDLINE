@@ -89,7 +89,15 @@ No policy violations, truthfulness violations or harness crashes for TrustSeller
 - Hold-out and Buyer Arena results were recorded on earlier frozen versions of the seller (`docs/adr/`, `docs/p5-arena.md`).
 - Some files in `docs/` are dated records, and parts of them are out of date: the kit README was later replaced, and the seller later gained two settings that are off by default.
 
-Development was supported by AI tools, including Claude Code and ChatGPT, for implementation, analysis, testing, and documentation. The project team reviewed and approved the resulting work.
+## AI Assistance and Team Contributions
+
+REDLINE was a collaborative effort by all three members of Team 3D2Y, from the initial idea and problem understanding to the design, development, testing, and final implementation. We worked together on shaping the solution, making technical and architectural decisions, building and integrating its components, testing different approaches, debugging issues, analysing benchmark results, and documenting the system.
+
+Throughout development, we used AI tools to support our work. Claude Code helped us with implementation, code analysis, debugging, testing, and technical documentation. ChatGPT helped us think through the problem, plan the project, explore architectural approaches, review technical decisions, interpret benchmark results, and organise our development and release process.
+
+These tools were part of our development workflow, but the direction of the project, the engineering decisions, and responsibility for the final system remained with our team. All three members contributed to bringing REDLINE to its final form.
+
+The seller agent makes its negotiation decisions using its implemented logic and does not rely on an AI language model at runtime.
 
 ## More
 
