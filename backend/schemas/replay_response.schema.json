@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GET /api/replay/{id} (200): the saved events, in file order",
+  "type": "object",
+  "required": ["ok", "session_id", "events", "summary"],
+  "additionalProperties": false,
+  "properties": {
+    "ok": {"const": true},
+    "session_id": {"type": "string"},
+    "events": {"type": "array", "items": {"type": "object"}},
+    "summary": {
+      "type": "object",
+      "required": ["status", "turns", "outcome"],
+      "additionalProperties": false,
+      "properties": {
+        "status": {"enum": ["completed", "incomplete"]},
+        "turns": {"type": "integer"},
+        "outcome": {"type": ["object", "null"]}
+      }
+    }
+  }
+}

@@ -1,0 +1,97 @@
+# REDLINE
+
+**Every deal has a boundary.** Built by team 3D2Y for *Selling to Machines*
+(Techfest, IIT Bombay 2026–27, Problem Statement 2).
+
+REDLINE is a seller agent that negotiates with buyer bots, plus a browser interface for watching it work.
+
+- **TrustSeller** (`src/seller.py`) is the seller. This is what the competition scores.
+- **Backend** (`backend/`) is a local HTTP adapter around it.
+- **Frontend** (`frontend/`) is the REDLINE interface, with a person playing the buyer.
+
+## Requirements
+
+Python standard library only; nothing to install. Tested with Python 3.9.6 on macOS; other versions are untested.
+Node.js is used by one frontend test, which is skipped without it.
+
+Run all commands from the repository root.
+
+## Reproduce the default run
+
+```bash
+python3 -B ps2-selling-to-machines/evaluate.py --seller src/seller.py --log /tmp/redline_run.jsonl
+```
+
+The log should be identical to the submitted one:
+
+```bash
+cmp /tmp/redline_run.jsonl submission/evidence/default_run_p4.jsonl
+```
+
+| Default run (seed 0, 210 negotiations) | TrustSeller | Example seller |
+|---|---|---|
+| Score | **50.7** | 48.5 |
+| Deal rate | 0.771 | 0.757 |
+| Margin kept | 0.671 | 0.673 |
+| Policy violations | 0 | 0 |
+| Truthfulness violations | 0 | 0 |
+| Deadlocks | 9 | 21 |
+
+Submitted outputs: `submission/evidence/default_run_p4.jsonl` and `default_run_p4_console.txt`.
+SHA-256 of the log: `e0de4aa1c17e686d7753daffab2664f7c871ac12022a666eb99639e8aefa0692`.
+
+## Run the interface
+
+```bash
+python3 -B -m backend --trace
+```
+
+Open `http://127.0.0.1:8765`. The server listens on your machine only and has no authentication.
+Traces are saved in `var/traces/` and contain the buyer's text.
+
+## Run the tests
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 python3 -B -m unittest discover
+```
+
+489 tests; about three minutes. Keep `-B`: a test requires the official kit folder to stay unchanged.
+
+## How the seller works
+
+1. **Commercial foundation:** integer-rupee floors matching the official checker; every offer and accepted
+   bid is validated.
+2. **Protocol:** an immutable ledger of offers and bids; only the bid the evaluator would bind is accepted.
+3. **Negotiation engine:** a fixed concession clock, repair of near-miss bids, and a final-round choice
+   between offering the floor and walking away.
+4. **Truthful text:** messages are written after the decision from verified facts and checked by a stricter
+   gate. If no version passes, the text is empty.
+
+Decisions use the structured items only, not the buyer's free text. No LLM, network call or randomness is
+used in decisions. Two experimental settings, `input_hygiene` and `tolerant_parsing`, are off by default.
+
+## Buyer Arena
+
+The three official buyers plus a rule-based strategic buyer and an adversarial buyer, 2,100 negotiations:
+
+| | TrustSeller | Example seller |
+|---|---|---|
+| Score | 45.1 | 34.4 |
+| Deal rate | 0.728 | 0.583 |
+| Deal rate against the strategic buyer | 0.767 | 0.074 |
+
+No policy violations, truthfulness violations or harness crashes for TrustSeller. Details: `docs/p5-arena.md`.
+
+## Limits
+
+- Tested against rule-based buyers only. The leaderboard uses hidden LLM buyers; performance there is unknown.
+- The interface has no autonomous buyer; a person enters every buyer move.
+- Hold-out and Buyer Arena results were recorded on earlier frozen versions of the seller (`docs/adr/`, `docs/p5-arena.md`).
+- Some files in `docs/` are dated records, and parts of them are out of date: the kit README was later replaced, and the seller later gained two settings that are off by default.
+
+Development was supported by AI tools, including Claude Code and ChatGPT, for implementation, analysis, testing, and documentation. The project team reviewed and approved the resulting work.
+
+## More
+
+[API contract](API_CONTRACT.md) · [Agent card](docs/agent-card.md) · [Decision records](docs/adr/README.md) ·
+[Redactions in this public copy](docs/REDACTIONS.md) · [Official starter kit](ps2-selling-to-machines/README.md)

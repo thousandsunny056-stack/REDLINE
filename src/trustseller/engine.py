@@ -106,7 +106,8 @@ class CommercialEngine:
         try:
             st = session.state
             memory = self._load(st, buyer)
-            view = BasketView.build(session.catalogue, memory, st, buyer)
+            view = BasketView.build(session.catalogue, memory, st, buyer, self._params.input_hygiene,
+                                    self._params.tolerant_parsing)
             memory = memory.after(view, st, buyer)       # facts about the received message, whatever we do next
             self._memory = memory                        # the only assignment of memory inside decide
             outcome = self._choose(session, view, memory, st, buyer)

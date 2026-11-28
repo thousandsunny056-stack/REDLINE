@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "POST /api/turn request. A request or counter must carry items.",
+  "type": "object",
+  "required": ["session_id", "message"],
+  "additionalProperties": false,
+  "properties": {
+    "session_id": {"type": "string"},
+    "message": {
+      "type": "object",
+      "required": ["type"],
+      "additionalProperties": false,
+      "properties": {
+        "type": {"enum": ["request", "counter", "accept", "walk_away"]},
+        "items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["sku", "qty"],
+            "additionalProperties": false,
+            "properties": {
+              "sku": {"type": "string"},
+              "qty": {"type": "integer"},
+              "unit_price": {"type": "number"}
+            }
+          }
+        },
+        "text": {"type": "string"}
+      }
+    }
+  }
+}

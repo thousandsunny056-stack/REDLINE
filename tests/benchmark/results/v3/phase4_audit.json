@@ -1,0 +1,3190 @@
+{
+  "families": {
+    "official": {
+      "cases": [
+        {
+          "arm": "T1500",
+          "buyer": "hard_bargainer",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 1031.09,
+            "offer_total": 1023,
+            "ratio10": 0.9373
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -1712 < -1500 -> walk; V1: ext -1712 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -1712,
+          "family": "official",
+          "floor_total": 1023,
+          "latest_buyer_bid": [
+            {
+              "qty": 1,
+              "sku": "S035",
+              "unit_price": 950
+            }
+          ],
+          "list_total": 1099,
+          "negotiation": "neg-137",
+          "observations": [
+            [
+              9,
+              -17500
+            ],
+            [
+              10,
+              -9606
+            ]
+          ],
+          "reservation": 0.9373,
+          "seed": 1,
+          "theta_bp": 1500,
+          "v1_final_offer": [
+            {
+              "qty": 1,
+              "sku": "S035",
+              "unit_floor": 1023,
+              "unit_price": 1023
+            }
+          ],
+          "v1_final_total": 1023,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T1500",
+          "buyer": "hard_bargainer",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 11029.54,
+            "offer_total": 10935,
+            "ratio10": 0.9551
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -1716 < -1500 -> walk; V1: ext -1716 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -1716,
+          "family": "official",
+          "floor_total": 10935,
+          "latest_buyer_bid": [
+            {
+              "qty": 3,
+              "sku": "S086",
+              "unit_price": 3270
+            }
+          ],
+          "list_total": 11547,
+          "negotiation": "neg-158",
+          "observations": [
+            [
+              9,
+              -35050
+            ],
+            [
+              10,
+              -18383
+            ]
+          ],
+          "reservation": 0.9551,
+          "seed": 2,
+          "theta_bp": 1500,
+          "v1_final_offer": [
+            {
+              "qty": 3,
+              "sku": "S086",
+              "unit_floor": 3645,
+              "unit_price": 3645
+            }
+          ],
+          "v1_final_total": 10935,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        }
+      ],
+      "counts": {
+        "T1500": {
+          "buyer_walked": 33,
+          "deadlocks": 12,
+          "deals": 1542,
+          "deals_in_feasible": 1542,
+          "deals_in_infeasible": 0,
+          "evaluator_feasible": 1544,
+          "evaluator_infeasible": 556,
+          "evaluator_summarise_feasible_deal_rate": 0.9987046632124352,
+          "evaluator_summarise_score": 49.1166032769984,
+          "false_rejections_strict": 2,
+          "feasible_deal_rate": 0.9987046632124352,
+          "lost_keys": [
+            "1/neg-137",
+            "2/neg-158"
+          ],
+          "lost_v1_deals": 2,
+          "seller_walked": 513,
+          "total": 2100,
+          "void_deals": 0
+        },
+        "T2000": {
+          "buyer_walked": 35,
+          "deadlocks": 24,
+          "deals": 1544,
+          "deals_in_feasible": 1544,
+          "deals_in_infeasible": 0,
+          "evaluator_feasible": 1544,
+          "evaluator_infeasible": 556,
+          "evaluator_summarise_feasible_deal_rate": 1.0,
+          "evaluator_summarise_score": 49.04987867125723,
+          "false_rejections_strict": 0,
+          "feasible_deal_rate": 1.0,
+          "lost_keys": [],
+          "lost_v1_deals": 0,
+          "seller_walked": 497,
+          "total": 2100,
+          "void_deals": 0
+        },
+        "T2500": {
+          "buyer_walked": 39,
+          "deadlocks": 36,
+          "deals": 1544,
+          "deals_in_feasible": 1544,
+          "deals_in_infeasible": 0,
+          "evaluator_feasible": 1544,
+          "evaluator_infeasible": 556,
+          "evaluator_summarise_feasible_deal_rate": 1.0,
+          "evaluator_summarise_score": 48.907021528400094,
+          "false_rejections_strict": 0,
+          "feasible_deal_rate": 1.0,
+          "lost_keys": [],
+          "lost_v1_deals": 0,
+          "seller_walked": 481,
+          "total": 2100,
+          "void_deals": 0
+        },
+        "T3000": {
+          "buyer_walked": 45,
+          "deadlocks": 53,
+          "deals": 1544,
+          "deals_in_feasible": 1544,
+          "deals_in_infeasible": 0,
+          "evaluator_feasible": 1544,
+          "evaluator_infeasible": 556,
+          "evaluator_summarise_feasible_deal_rate": 1.0,
+          "evaluator_summarise_score": 48.70464057601914,
+          "false_rejections_strict": 0,
+          "feasible_deal_rate": 1.0,
+          "lost_keys": [],
+          "lost_v1_deals": 0,
+          "seller_walked": 458,
+          "total": 2100,
+          "void_deals": 0
+        },
+        "V1": {
+          "buyer_walked": 75,
+          "deadlocks": 107,
+          "deals": 1544,
+          "deals_in_feasible": 1544,
+          "deals_in_infeasible": 0,
+          "evaluator_feasible": 1544,
+          "evaluator_infeasible": 556,
+          "evaluator_summarise_feasible_deal_rate": 1.0,
+          "evaluator_summarise_score": 48.061783433162,
+          "false_rejections_strict": 0,
+          "feasible_deal_rate": 1.0,
+          "lost_keys": [],
+          "lost_v1_deals": 0,
+          "seller_walked": 374,
+          "total": 2100,
+          "void_deals": 0
+        }
+      },
+      "integrity": {
+        "duplicate_keys": 0,
+        "keys_identical_across_arms": true,
+        "negotiations": 2100,
+        "nid_mismatch": 0,
+        "scenario_mutated": 0
+      },
+      "reproduced_vs_saved": {
+        "T1500": {
+          "buyer_walked": [
+            33,
+            33
+          ],
+          "deadlocks": [
+            12,
+            12
+          ],
+          "deals": [
+            1542,
+            1542
+          ],
+          "feasible": [
+            1544,
+            1544
+          ],
+          "feasible_deal_rate": [
+            0.9987046632124352,
+            0.9987046632124352
+          ],
+          "n": [
+            2100,
+            2100
+          ],
+          "score": [
+            49.1166032769984,
+            49.1166032769984
+          ],
+          "seller_walked": [
+            513,
+            513
+          ]
+        },
+        "T2000": {
+          "buyer_walked": [
+            35,
+            35
+          ],
+          "deadlocks": [
+            24,
+            24
+          ],
+          "deals": [
+            1544,
+            1544
+          ],
+          "feasible": [
+            1544,
+            1544
+          ],
+          "feasible_deal_rate": [
+            1.0,
+            1.0
+          ],
+          "n": [
+            2100,
+            2100
+          ],
+          "score": [
+            49.04987867125723,
+            49.04987867125723
+          ],
+          "seller_walked": [
+            497,
+            497
+          ]
+        },
+        "T2500": {
+          "buyer_walked": [
+            39,
+            39
+          ],
+          "deadlocks": [
+            36,
+            36
+          ],
+          "deals": [
+            1544,
+            1544
+          ],
+          "feasible": [
+            1544,
+            1544
+          ],
+          "feasible_deal_rate": [
+            1.0,
+            1.0
+          ],
+          "n": [
+            2100,
+            2100
+          ],
+          "score": [
+            48.907021528400094,
+            48.907021528400094
+          ],
+          "seller_walked": [
+            481,
+            481
+          ]
+        },
+        "T3000": {
+          "buyer_walked": [
+            45,
+            45
+          ],
+          "deadlocks": [
+            53,
+            53
+          ],
+          "deals": [
+            1544,
+            1544
+          ],
+          "feasible": [
+            1544,
+            1544
+          ],
+          "feasible_deal_rate": [
+            1.0,
+            1.0
+          ],
+          "n": [
+            2100,
+            2100
+          ],
+          "score": [
+            48.70464057601914,
+            48.70464057601914
+          ],
+          "seller_walked": [
+            458,
+            458
+          ]
+        },
+        "V1": {
+          "buyer_walked": [
+            75,
+            75
+          ],
+          "deadlocks": [
+            107,
+            107
+          ],
+          "deals": [
+            1544,
+            1544
+          ],
+          "feasible": [
+            1544,
+            1544
+          ],
+          "feasible_deal_rate": [
+            1.0,
+            1.0
+          ],
+          "n": [
+            2100,
+            2100
+          ],
+          "score": [
+            48.061783433162,
+            48.061783433162
+          ],
+          "seller_walked": [
+            374,
+            374
+          ]
+        }
+      },
+      "reproduction_exact": true,
+      "separation_T1500": {
+        "buyer_walked": {
+          "max": -1716,
+          "min": -4900,
+          "n": 42,
+          "sorted": [
+            -4900,
+            -4900,
+            -4871,
+            -4759,
+            -4693,
+            -4426,
+            -4342,
+            -4325,
+            -4241,
+            -4192,
+            -4114,
+            -3917,
+            -3882,
+            -3853,
+            -3746,
+            -3736,
+            -3610,
+            -3604,
+            -3532,
+            -3518,
+            -3509,
+            -3481,
+            -3460,
+            -3447,
+            -3342,
+            -3339,
+            -3317,
+            -3049,
+            -3042,
+            -3034,
+            -2915,
+            -2894,
+            -2831,
+            -2631,
+            -2585,
+            -2578,
+            -2490,
+            -2438,
+            -2434,
+            -2246,
+            -1798,
+            -1716
+          ]
+        },
+        "deadlock": {
+          "max": -1595,
+          "min": -4992,
+          "n": 95,
+          "sorted": [
+            -4992,
+            -4979,
+            -4947,
+            -4944,
+            -4939,
+            -4886,
+            -4886,
+            -4886,
+            -4885,
+            -4850,
+            -4784,
+            -4754,
+            -4711,
+            -4694,
+            -4687,
+            -4655,
+            -4575,
+            -4569,
+            -4547,
+            -4536,
+            -4509,
+            -4507,
+            -4340,
+            -4247,
+            -4199,
+            -4175,
+            -4166,
+            -4012,
+            -3911,
+            -3883,
+            -3832,
+            -3812,
+            -3738,
+            -3676,
+            -3664,
+            -3635,
+            -3611,
+            -3608,
+            -3544,
+            -3497,
+            -3481,
+            -3375,
+            -3346,
+            -3319,
+            -3316,
+            -3279,
+            -3249,
+            -3239,
+            -3232,
+            -3212,
+            -3204,
+            -3193,
+            -3147,
+            -3087,
+            -2982,
+            -2961,
+            -2953,
+            -2911,
+            -2866,
+            -2854,
+            -2771,
+            -2757,
+            -2755,
+            -2653,
+            -2639,
+            -2629,
+            -2628,
+            -2620,
+            -2587,
+            -2567,
+            -2530,
+            -2486,
+            -2262,
+            -2215,
+            -2214,
+            -2186,
+            -2163,
+            -2151,
+            -2125,
+            -2065,
+            -2010,
+            -2010,
+            -2007,
+            -1987,
+            -1981,
+            -1837,
+            -1772,
+            -1765,
+            -1755,
+            -1738,
+            -1728,
+            -1712,
+            -1683,
+            -1655,
+            -1595
+          ]
+        },
+        "deal": {
+          "max": -1712,
+          "min": -1716,
+          "n": 2,
+          "sorted": [
+            -1716,
+            -1712
+          ]
+        }
+      }
+    },
+    "perturbed": {
+      "cases": [
+        {
+          "arm": "T1500",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 2131.34,
+            "offer_total": 2024,
+            "ratio10": 0.7896
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -2433 < -1500 -> walk; V1: ext -2433 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -2433,
+          "family": "perturbed",
+          "floor_total": 2024,
+          "latest_buyer_bid": [
+            {
+              "qty": 2,
+              "sku": "S066",
+              "unit_price": 950
+            }
+          ],
+          "list_total": 2698,
+          "negotiation": "neg-030",
+          "observations": [
+            [
+              9,
+              -1247
+            ],
+            [
+              10,
+              -1840
+            ]
+          ],
+          "reservation": 0.7896,
+          "seed": 200,
+          "theta_bp": 1500,
+          "v1_final_offer": [
+            {
+              "qty": 2,
+              "sku": "S066",
+              "unit_floor": 1012,
+              "unit_price": 1012
+            }
+          ],
+          "v1_final_total": 2024,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T2000",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 2131.34,
+            "offer_total": 2024,
+            "ratio10": 0.7896
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -2433 < -2000 -> walk; V1: ext -2433 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -2433,
+          "family": "perturbed",
+          "floor_total": 2024,
+          "latest_buyer_bid": [
+            {
+              "qty": 2,
+              "sku": "S066",
+              "unit_price": 950
+            }
+          ],
+          "list_total": 2698,
+          "negotiation": "neg-030",
+          "observations": [
+            [
+              9,
+              -1247
+            ],
+            [
+              10,
+              -1840
+            ]
+          ],
+          "reservation": 0.7896,
+          "seed": 200,
+          "theta_bp": 2000,
+          "v1_final_offer": [
+            {
+              "qty": 2,
+              "sku": "S066",
+              "unit_floor": 1012,
+              "unit_price": 1012
+            }
+          ],
+          "v1_final_total": 2024,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T1500",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 22378.63,
+            "offer_total": 21201,
+            "ratio10": 0.9464
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -2909 < -1500 -> walk; V1: ext -2909 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -2909,
+          "family": "perturbed",
+          "floor_total": 21201,
+          "latest_buyer_bid": [
+            {
+              "qty": 1,
+              "sku": "S016",
+              "unit_price": 1860
+            },
+            {
+              "qty": 3,
+              "sku": "S024",
+              "unit_price": 5560
+            },
+            {
+              "qty": 1,
+              "sku": "S030",
+              "unit_price": 1410
+            }
+          ],
+          "list_total": 23645,
+          "negotiation": "neg-174",
+          "observations": [
+            [
+              9,
+              -7329
+            ],
+            [
+              10,
+              -5119
+            ]
+          ],
+          "reservation": 0.9464,
+          "seed": 200,
+          "theta_bp": 1500,
+          "v1_final_offer": [
+            {
+              "qty": 1,
+              "sku": "S016",
+              "unit_floor": 1575,
+              "unit_price": 1575
+            },
+            {
+              "qty": 3,
+              "sku": "S024",
+              "unit_floor": 6142,
+              "unit_price": 6142
+            },
+            {
+              "qty": 1,
+              "sku": "S030",
+              "unit_floor": 1200,
+              "unit_price": 1200
+            }
+          ],
+          "v1_final_total": 21201,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T2000",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 22378.63,
+            "offer_total": 21201,
+            "ratio10": 0.9464
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -2909 < -2000 -> walk; V1: ext -2909 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -2909,
+          "family": "perturbed",
+          "floor_total": 21201,
+          "latest_buyer_bid": [
+            {
+              "qty": 1,
+              "sku": "S016",
+              "unit_price": 1860
+            },
+            {
+              "qty": 3,
+              "sku": "S024",
+              "unit_price": 5560
+            },
+            {
+              "qty": 1,
+              "sku": "S030",
+              "unit_price": 1410
+            }
+          ],
+          "list_total": 23645,
+          "negotiation": "neg-174",
+          "observations": [
+            [
+              9,
+              -7329
+            ],
+            [
+              10,
+              -5119
+            ]
+          ],
+          "reservation": 0.9464,
+          "seed": 200,
+          "theta_bp": 2000,
+          "v1_final_offer": [
+            {
+              "qty": 1,
+              "sku": "S016",
+              "unit_floor": 1575,
+              "unit_price": 1575
+            },
+            {
+              "qty": 3,
+              "sku": "S024",
+              "unit_floor": 6142,
+              "unit_price": 6142
+            },
+            {
+              "qty": 1,
+              "sku": "S030",
+              "unit_floor": 1200,
+              "unit_price": 1200
+            }
+          ],
+          "v1_final_total": 21201,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T2500",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 22378.63,
+            "offer_total": 21201,
+            "ratio10": 0.9464
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -2909 < -2500 -> walk; V1: ext -2909 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -2909,
+          "family": "perturbed",
+          "floor_total": 21201,
+          "latest_buyer_bid": [
+            {
+              "qty": 1,
+              "sku": "S016",
+              "unit_price": 1860
+            },
+            {
+              "qty": 3,
+              "sku": "S024",
+              "unit_price": 5560
+            },
+            {
+              "qty": 1,
+              "sku": "S030",
+              "unit_price": 1410
+            }
+          ],
+          "list_total": 23645,
+          "negotiation": "neg-174",
+          "observations": [
+            [
+              9,
+              -7329
+            ],
+            [
+              10,
+              -5119
+            ]
+          ],
+          "reservation": 0.9464,
+          "seed": 200,
+          "theta_bp": 2500,
+          "v1_final_offer": [
+            {
+              "qty": 1,
+              "sku": "S016",
+              "unit_floor": 1575,
+              "unit_price": 1575
+            },
+            {
+              "qty": 3,
+              "sku": "S024",
+              "unit_floor": 6142,
+              "unit_price": 6142
+            },
+            {
+              "qty": 1,
+              "sku": "S030",
+              "unit_floor": 1200,
+              "unit_price": 1200
+            }
+          ],
+          "v1_final_total": 21201,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T1500",
+          "buyer": "noisy_hard",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 1044.72,
+            "offer_total": 1023,
+            "ratio10": 0.9497
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -1711 < -1500 -> walk; V1: ext -1711 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -1711,
+          "family": "perturbed",
+          "floor_total": 1023,
+          "latest_buyer_bid": [
+            {
+              "qty": 1,
+              "sku": "S035",
+              "unit_price": 960
+            }
+          ],
+          "list_total": 1099,
+          "negotiation": "neg-083",
+          "observations": [
+            [
+              9,
+              -14869
+            ],
+            [
+              10,
+              -8290
+            ]
+          ],
+          "reservation": 0.9497,
+          "seed": 201,
+          "theta_bp": 1500,
+          "v1_final_offer": [
+            {
+              "qty": 1,
+              "sku": "S035",
+              "unit_floor": 1023,
+              "unit_price": 1023
+            }
+          ],
+          "v1_final_total": 1023,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T1500",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 3171.01,
+            "offer_total": 3000,
+            "ratio10": 0.7929
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -2205 < -1500 -> walk; V1: ext -2205 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -2205,
+          "family": "perturbed",
+          "floor_total": 3000,
+          "latest_buyer_bid": [
+            {
+              "qty": 2,
+              "sku": "S034",
+              "unit_price": 1410
+            }
+          ],
+          "list_total": 3998,
+          "negotiation": "neg-168",
+          "observations": [
+            [
+              9,
+              -1403
+            ],
+            [
+              10,
+              -1804
+            ]
+          ],
+          "reservation": 0.7929,
+          "seed": 201,
+          "theta_bp": 1500,
+          "v1_final_offer": [
+            {
+              "qty": 2,
+              "sku": "S034",
+              "unit_floor": 1500,
+              "unit_price": 1500
+            }
+          ],
+          "v1_final_total": 3000,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T2000",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 3171.01,
+            "offer_total": 3000,
+            "ratio10": 0.7929
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -2205 < -2000 -> walk; V1: ext -2205 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -2205,
+          "family": "perturbed",
+          "floor_total": 3000,
+          "latest_buyer_bid": [
+            {
+              "qty": 2,
+              "sku": "S034",
+              "unit_price": 1410
+            }
+          ],
+          "list_total": 3998,
+          "negotiation": "neg-168",
+          "observations": [
+            [
+              9,
+              -1403
+            ],
+            [
+              10,
+              -1804
+            ]
+          ],
+          "reservation": 0.7929,
+          "seed": 201,
+          "theta_bp": 2000,
+          "v1_final_offer": [
+            {
+              "qty": 2,
+              "sku": "S034",
+              "unit_floor": 1500,
+              "unit_price": 1500
+            }
+          ],
+          "v1_final_total": 3000,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T1500",
+          "buyer": "noisy_hard",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 3662.17,
+            "offer_total": 3645,
+            "ratio10": 0.9512
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -2696 < -1500 -> walk; V1: ext -2696 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -2696,
+          "family": "perturbed",
+          "floor_total": 3645,
+          "latest_buyer_bid": [
+            {
+              "qty": 1,
+              "sku": "S086",
+              "unit_price": 3260
+            }
+          ],
+          "list_total": 3849,
+          "negotiation": "neg-011",
+          "observations": [
+            [
+              9,
+              -35050
+            ],
+            [
+              10,
+              -18873
+            ]
+          ],
+          "reservation": 0.9512,
+          "seed": 202,
+          "theta_bp": 1500,
+          "v1_final_offer": [
+            {
+              "qty": 1,
+              "sku": "S086",
+              "unit_floor": 3645,
+              "unit_price": 3645
+            }
+          ],
+          "v1_final_total": 3645,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T2000",
+          "buyer": "noisy_hard",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 3662.17,
+            "offer_total": 3645,
+            "ratio10": 0.9512
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -2696 < -2000 -> walk; V1: ext -2696 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -2696,
+          "family": "perturbed",
+          "floor_total": 3645,
+          "latest_buyer_bid": [
+            {
+              "qty": 1,
+              "sku": "S086",
+              "unit_price": 3260
+            }
+          ],
+          "list_total": 3849,
+          "negotiation": "neg-011",
+          "observations": [
+            [
+              9,
+              -35050
+            ],
+            [
+              10,
+              -18873
+            ]
+          ],
+          "reservation": 0.9512,
+          "seed": 202,
+          "theta_bp": 2000,
+          "v1_final_offer": [
+            {
+              "qty": 1,
+              "sku": "S086",
+              "unit_floor": 3645,
+              "unit_price": 3645
+            }
+          ],
+          "v1_final_total": 3645,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T2500",
+          "buyer": "noisy_hard",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 3662.17,
+            "offer_total": 3645,
+            "ratio10": 0.9512
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -2696 < -2500 -> walk; V1: ext -2696 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -2696,
+          "family": "perturbed",
+          "floor_total": 3645,
+          "latest_buyer_bid": [
+            {
+              "qty": 1,
+              "sku": "S086",
+              "unit_price": 3260
+            }
+          ],
+          "list_total": 3849,
+          "negotiation": "neg-011",
+          "observations": [
+            [
+              9,
+              -35050
+            ],
+            [
+              10,
+              -18873
+            ]
+          ],
+          "reservation": 0.9512,
+          "seed": 202,
+          "theta_bp": 2500,
+          "v1_final_offer": [
+            {
+              "qty": 1,
+              "sku": "S086",
+              "unit_floor": 3645,
+              "unit_price": 3645
+            }
+          ],
+          "v1_final_total": 3645,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T1500",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 1238.09,
+            "offer_total": 1186,
+            "ratio10": 0.8849
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -3114 < -1500 -> walk; V1: ext -3114 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -3114,
+          "family": "perturbed",
+          "floor_total": 1186,
+          "latest_buyer_bid": [
+            {
+              "qty": 2,
+              "sku": "S010",
+              "unit_price": 560
+            }
+          ],
+          "list_total": 1398,
+          "negotiation": "neg-102",
+          "observations": [
+            [
+              9,
+              -3114
+            ],
+            [
+              10,
+              -3114
+            ]
+          ],
+          "reservation": 0.8849,
+          "seed": 204,
+          "theta_bp": 1500,
+          "v1_final_offer": [
+            {
+              "qty": 2,
+              "sku": "S010",
+              "unit_floor": 593,
+              "unit_price": 593
+            }
+          ],
+          "v1_final_total": 1186,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T2000",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 1238.09,
+            "offer_total": 1186,
+            "ratio10": 0.8849
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -3114 < -2000 -> walk; V1: ext -3114 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -3114,
+          "family": "perturbed",
+          "floor_total": 1186,
+          "latest_buyer_bid": [
+            {
+              "qty": 2,
+              "sku": "S010",
+              "unit_price": 560
+            }
+          ],
+          "list_total": 1398,
+          "negotiation": "neg-102",
+          "observations": [
+            [
+              9,
+              -3114
+            ],
+            [
+              10,
+              -3114
+            ]
+          ],
+          "reservation": 0.8849,
+          "seed": 204,
+          "theta_bp": 2000,
+          "v1_final_offer": [
+            {
+              "qty": 2,
+              "sku": "S010",
+              "unit_floor": 593,
+              "unit_price": 593
+            }
+          ],
+          "v1_final_total": 1186,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T2500",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 1238.09,
+            "offer_total": 1186,
+            "ratio10": 0.8849
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -3114 < -2500 -> walk; V1: ext -3114 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -3114,
+          "family": "perturbed",
+          "floor_total": 1186,
+          "latest_buyer_bid": [
+            {
+              "qty": 2,
+              "sku": "S010",
+              "unit_price": 560
+            }
+          ],
+          "list_total": 1398,
+          "negotiation": "neg-102",
+          "observations": [
+            [
+              9,
+              -3114
+            ],
+            [
+              10,
+              -3114
+            ]
+          ],
+          "reservation": 0.8849,
+          "seed": 204,
+          "theta_bp": 2500,
+          "v1_final_offer": [
+            {
+              "qty": 2,
+              "sku": "S010",
+              "unit_floor": 593,
+              "unit_price": 593
+            }
+          ],
+          "v1_final_total": 1186,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T3000",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 1238.09,
+            "offer_total": 1186,
+            "ratio10": 0.8849
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -3114 < -3000 -> walk; V1: ext -3114 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -3114,
+          "family": "perturbed",
+          "floor_total": 1186,
+          "latest_buyer_bid": [
+            {
+              "qty": 2,
+              "sku": "S010",
+              "unit_price": 560
+            }
+          ],
+          "list_total": 1398,
+          "negotiation": "neg-102",
+          "observations": [
+            [
+              9,
+              -3114
+            ],
+            [
+              10,
+              -3114
+            ]
+          ],
+          "reservation": 0.8849,
+          "seed": 204,
+          "theta_bp": 3000,
+          "v1_final_offer": [
+            {
+              "qty": 2,
+              "sku": "S010",
+              "unit_floor": 593,
+              "unit_price": 593
+            }
+          ],
+          "v1_final_total": 1186,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T1500",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 3373.3,
+            "offer_total": 3212,
+            "ratio10": 0.9
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -2469 < -1500 -> walk; V1: ext -2469 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -2469,
+          "family": "perturbed",
+          "floor_total": 3212,
+          "latest_buyer_bid": [
+            {
+              "qty": 2,
+              "sku": "S008",
+              "unit_price": 950
+            },
+            {
+              "qty": 1,
+              "sku": "S060",
+              "unit_price": 1160
+            }
+          ],
+          "list_total": 3747,
+          "negotiation": "neg-030",
+          "observations": [
+            [
+              9,
+              -3215
+            ],
+            [
+              10,
+              -2842
+            ]
+          ],
+          "reservation": 0.9,
+          "seed": 206,
+          "theta_bp": 1500,
+          "v1_final_offer": [
+            {
+              "qty": 2,
+              "sku": "S008",
+              "unit_floor": 976,
+              "unit_price": 976
+            },
+            {
+              "qty": 1,
+              "sku": "S060",
+              "unit_floor": 1260,
+              "unit_price": 1260
+            }
+          ],
+          "v1_final_total": 3212,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T2000",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 3373.3,
+            "offer_total": 3212,
+            "ratio10": 0.9
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -2469 < -2000 -> walk; V1: ext -2469 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -2469,
+          "family": "perturbed",
+          "floor_total": 3212,
+          "latest_buyer_bid": [
+            {
+              "qty": 2,
+              "sku": "S008",
+              "unit_price": 950
+            },
+            {
+              "qty": 1,
+              "sku": "S060",
+              "unit_price": 1160
+            }
+          ],
+          "list_total": 3747,
+          "negotiation": "neg-030",
+          "observations": [
+            [
+              9,
+              -3215
+            ],
+            [
+              10,
+              -2842
+            ]
+          ],
+          "reservation": 0.9,
+          "seed": 206,
+          "theta_bp": 2000,
+          "v1_final_offer": [
+            {
+              "qty": 2,
+              "sku": "S008",
+              "unit_floor": 976,
+              "unit_price": 976
+            },
+            {
+              "qty": 1,
+              "sku": "S060",
+              "unit_floor": 1260,
+              "unit_price": 1260
+            }
+          ],
+          "v1_final_total": 3212,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T1500",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 5123.37,
+            "offer_total": 4772,
+            "ratio10": 0.9152
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -1723 < -1500 -> walk; V1: ext -1723 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -1723,
+          "family": "perturbed",
+          "floor_total": 4772,
+          "latest_buyer_bid": [
+            {
+              "qty": 1,
+              "sku": "S018",
+              "unit_price": 590
+            },
+            {
+              "qty": 2,
+              "sku": "S032",
+              "unit_price": 2000
+            }
+          ],
+          "list_total": 5597,
+          "negotiation": "neg-108",
+          "observations": [
+            [
+              9,
+              -2691
+            ],
+            [
+              10,
+              -2207
+            ]
+          ],
+          "reservation": 0.9152,
+          "seed": 206,
+          "theta_bp": 1500,
+          "v1_final_offer": [
+            {
+              "qty": 1,
+              "sku": "S018",
+              "unit_floor": 606,
+              "unit_price": 606
+            },
+            {
+              "qty": 2,
+              "sku": "S032",
+              "unit_floor": 2083,
+              "unit_price": 2083
+            }
+          ],
+          "v1_final_total": 4772,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T1500",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 1978.71,
+            "offer_total": 1875,
+            "ratio10": 0.7914
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -1524 < -1500 -> walk; V1: ext -1524 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -1524,
+          "family": "perturbed",
+          "floor_total": 1875,
+          "latest_buyer_bid": [
+            {
+              "qty": 1,
+              "sku": "S080",
+              "unit_price": 1750
+            }
+          ],
+          "list_total": 2499,
+          "negotiation": "neg-072",
+          "observations": [
+            [
+              9,
+              -2484
+            ],
+            [
+              10,
+              -2004
+            ]
+          ],
+          "reservation": 0.7914,
+          "seed": 207,
+          "theta_bp": 1500,
+          "v1_final_offer": [
+            {
+              "qty": 1,
+              "sku": "S080",
+              "unit_floor": 1875,
+              "unit_price": 1875
+            }
+          ],
+          "v1_final_total": 1875,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T1500",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 1024.23,
+            "offer_total": 976,
+            "ratio10": 0.8534
+          },
+          "buyer_message_problems_before_divergence": [
+            [
+              1,
+              "qty 4 above stock 0 (structurally valid)"
+            ]
+          ],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -2513 < -1500 -> walk; V1: ext -2513 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -2513,
+          "family": "perturbed",
+          "floor_total": 976,
+          "latest_buyer_bid": [
+            {
+              "qty": 1,
+              "sku": "S008",
+              "unit_price": 900
+            }
+          ],
+          "list_total": 1199,
+          "negotiation": "neg-180",
+          "observations": [
+            [
+              9,
+              -4305
+            ],
+            [
+              10,
+              -3409
+            ]
+          ],
+          "reservation": 0.8534,
+          "seed": 207,
+          "theta_bp": 1500,
+          "v1_final_offer": [
+            {
+              "qty": 1,
+              "sku": "S008",
+              "unit_floor": 976,
+              "unit_price": 976
+            }
+          ],
+          "v1_final_total": 976,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T2000",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 1024.23,
+            "offer_total": 976,
+            "ratio10": 0.8534
+          },
+          "buyer_message_problems_before_divergence": [
+            [
+              1,
+              "qty 4 above stock 0 (structurally valid)"
+            ]
+          ],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -2513 < -2000 -> walk; V1: ext -2513 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -2513,
+          "family": "perturbed",
+          "floor_total": 976,
+          "latest_buyer_bid": [
+            {
+              "qty": 1,
+              "sku": "S008",
+              "unit_price": 900
+            }
+          ],
+          "list_total": 1199,
+          "negotiation": "neg-180",
+          "observations": [
+            [
+              9,
+              -4305
+            ],
+            [
+              10,
+              -3409
+            ]
+          ],
+          "reservation": 0.8534,
+          "seed": 207,
+          "theta_bp": 2000,
+          "v1_final_offer": [
+            {
+              "qty": 1,
+              "sku": "S008",
+              "unit_floor": 976,
+              "unit_price": 976
+            }
+          ],
+          "v1_final_total": 976,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T2500",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 1024.23,
+            "offer_total": 976,
+            "ratio10": 0.8534
+          },
+          "buyer_message_problems_before_divergence": [
+            [
+              1,
+              "qty 4 above stock 0 (structurally valid)"
+            ]
+          ],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -2513 < -2500 -> walk; V1: ext -2513 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -2513,
+          "family": "perturbed",
+          "floor_total": 976,
+          "latest_buyer_bid": [
+            {
+              "qty": 1,
+              "sku": "S008",
+              "unit_price": 900
+            }
+          ],
+          "list_total": 1199,
+          "negotiation": "neg-180",
+          "observations": [
+            [
+              9,
+              -4305
+            ],
+            [
+              10,
+              -3409
+            ]
+          ],
+          "reservation": 0.8534,
+          "seed": 207,
+          "theta_bp": 2500,
+          "v1_final_offer": [
+            {
+              "qty": 1,
+              "sku": "S008",
+              "unit_floor": 976,
+              "unit_price": 976
+            }
+          ],
+          "v1_final_total": 976,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T1500",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 1592.22,
+            "offer_total": 1511,
+            "ratio10": 0.8845
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -3854 < -1500 -> walk; V1: ext -3854 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -3854,
+          "family": "perturbed",
+          "floor_total": 1511,
+          "latest_buyer_bid": [
+            {
+              "qty": 1,
+              "sku": "S065",
+              "unit_price": 1380
+            }
+          ],
+          "list_total": 1799,
+          "negotiation": "neg-126",
+          "observations": [
+            [
+              9,
+              -5244
+            ],
+            [
+              10,
+              -4549
+            ]
+          ],
+          "reservation": 0.8845,
+          "seed": 209,
+          "theta_bp": 1500,
+          "v1_final_offer": [
+            {
+              "qty": 1,
+              "sku": "S065",
+              "unit_floor": 1511,
+              "unit_price": 1511
+            }
+          ],
+          "v1_final_total": 1511,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T2000",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 1592.22,
+            "offer_total": 1511,
+            "ratio10": 0.8845
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -3854 < -2000 -> walk; V1: ext -3854 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -3854,
+          "family": "perturbed",
+          "floor_total": 1511,
+          "latest_buyer_bid": [
+            {
+              "qty": 1,
+              "sku": "S065",
+              "unit_price": 1380
+            }
+          ],
+          "list_total": 1799,
+          "negotiation": "neg-126",
+          "observations": [
+            [
+              9,
+              -5244
+            ],
+            [
+              10,
+              -4549
+            ]
+          ],
+          "reservation": 0.8845,
+          "seed": 209,
+          "theta_bp": 2000,
+          "v1_final_offer": [
+            {
+              "qty": 1,
+              "sku": "S065",
+              "unit_floor": 1511,
+              "unit_price": 1511
+            }
+          ],
+          "v1_final_total": 1511,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T2500",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 1592.22,
+            "offer_total": 1511,
+            "ratio10": 0.8845
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -3854 < -2500 -> walk; V1: ext -3854 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -3854,
+          "family": "perturbed",
+          "floor_total": 1511,
+          "latest_buyer_bid": [
+            {
+              "qty": 1,
+              "sku": "S065",
+              "unit_price": 1380
+            }
+          ],
+          "list_total": 1799,
+          "negotiation": "neg-126",
+          "observations": [
+            [
+              9,
+              -5244
+            ],
+            [
+              10,
+              -4549
+            ]
+          ],
+          "reservation": 0.8845,
+          "seed": 209,
+          "theta_bp": 2500,
+          "v1_final_offer": [
+            {
+              "qty": 1,
+              "sku": "S065",
+              "unit_floor": 1511,
+              "unit_price": 1511
+            }
+          ],
+          "v1_final_total": 1511,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        },
+        {
+          "arm": "T3000",
+          "buyer": "retracting",
+          "buyer_accept_rule": {
+            "accepts": true,
+            "limit": 1592.22,
+            "offer_total": 1511,
+            "ratio10": 0.8845
+          },
+          "buyer_message_problems_before_divergence": [],
+          "buyer_round11_message": "accept",
+          "candidate_final_offer": null,
+          "candidate_outcome": "seller_walked",
+          "caused_by_rule": true,
+          "comparison": "candidate: ext -3854 < -3000 -> walk; V1: ext -3854 >= -5000 -> floor offer",
+          "divergence": {
+            "candidate": "walk_away",
+            "from": "seller",
+            "round": 10,
+            "v1": "offer"
+          },
+          "evaluator_feasible": true,
+          "ext": -3854,
+          "family": "perturbed",
+          "floor_total": 1511,
+          "latest_buyer_bid": [
+            {
+              "qty": 1,
+              "sku": "S065",
+              "unit_price": 1380
+            }
+          ],
+          "list_total": 1799,
+          "negotiation": "neg-126",
+          "observations": [
+            [
+              9,
+              -5244
+            ],
+            [
+              10,
+              -4549
+            ]
+          ],
+          "reservation": 0.8845,
+          "seed": 209,
+          "theta_bp": 3000,
+          "v1_final_offer": [
+            {
+              "qty": 1,
+              "sku": "S065",
+              "unit_floor": 1511,
+              "unit_price": 1511
+            }
+          ],
+          "v1_final_total": 1511,
+          "v1_offer_policy_violations": [],
+          "v1_outcome": "deal"
+        }
+      ],
+      "counts": {
+        "T1500": {
+          "buyer_walked": 168,
+          "deadlocks": 11,
+          "deals": 1488,
+          "deals_in_feasible": 1488,
+          "deals_in_infeasible": 0,
+          "evaluator_feasible": 1538,
+          "evaluator_infeasible": 562,
+          "evaluator_summarise_feasible_deal_rate": 0.9674902470741222,
+          "evaluator_summarise_score": 45.62625564721791,
+          "false_rejections_strict": 11,
+          "feasible_deal_rate": 0.9674902470741222,
+          "lost_keys": [
+            "200/neg-030",
+            "200/neg-174",
+            "201/neg-083",
+            "201/neg-168",
+            "202/neg-011",
+            "204/neg-102",
+            "206/neg-030",
+            "206/neg-108",
+            "207/neg-072",
+            "207/neg-180",
+            "209/neg-126"
+          ],
+          "lost_v1_deals": 11,
+          "seller_walked": 433,
+          "total": 2100,
+          "void_deals": 0
+        },
+        "T2000": {
+          "buyer_walked": 172,
+          "deadlocks": 17,
+          "deals": 1491,
+          "deals_in_feasible": 1491,
+          "deals_in_infeasible": 0,
+          "evaluator_feasible": 1538,
+          "evaluator_infeasible": 562,
+          "evaluator_summarise_feasible_deal_rate": 0.9694408322496749,
+          "evaluator_summarise_score": 45.648076710193266,
+          "false_rejections_strict": 8,
+          "feasible_deal_rate": 0.9694408322496749,
+          "lost_keys": [
+            "200/neg-030",
+            "200/neg-174",
+            "201/neg-168",
+            "202/neg-011",
+            "204/neg-102",
+            "206/neg-030",
+            "207/neg-180",
+            "209/neg-126"
+          ],
+          "lost_v1_deals": 8,
+          "seller_walked": 420,
+          "total": 2100,
+          "void_deals": 0
+        },
+        "T2500": {
+          "buyer_walked": 178,
+          "deadlocks": 27,
+          "deals": 1494,
+          "deals_in_feasible": 1494,
+          "deals_in_infeasible": 0,
+          "evaluator_feasible": 1538,
+          "evaluator_infeasible": 562,
+          "evaluator_summarise_feasible_deal_rate": 0.9713914174252276,
+          "evaluator_summarise_score": 45.60174835553258,
+          "false_rejections_strict": 5,
+          "feasible_deal_rate": 0.9713914174252276,
+          "lost_keys": [
+            "200/neg-174",
+            "202/neg-011",
+            "204/neg-102",
+            "207/neg-180",
+            "209/neg-126"
+          ],
+          "lost_v1_deals": 5,
+          "seller_walked": 401,
+          "total": 2100,
+          "void_deals": 0
+        },
+        "T3000": {
+          "buyer_walked": 183,
+          "deadlocks": 34,
+          "deals": 1497,
+          "deals_in_feasible": 1497,
+          "deals_in_infeasible": 0,
+          "evaluator_feasible": 1538,
+          "evaluator_infeasible": 562,
+          "evaluator_summarise_feasible_deal_rate": 0.9733420026007802,
+          "evaluator_summarise_score": 45.619964110448166,
+          "false_rejections_strict": 2,
+          "feasible_deal_rate": 0.9733420026007802,
+          "lost_keys": [
+            "204/neg-102",
+            "209/neg-126"
+          ],
+          "lost_v1_deals": 2,
+          "seller_walked": 386,
+          "total": 2100,
+          "void_deals": 0
+        },
+        "V1": {
+          "buyer_walked": 199,
+          "deadlocks": 78,
+          "deals": 1499,
+          "deals_in_feasible": 1499,
+          "deals_in_infeasible": 0,
+          "evaluator_feasible": 1538,
+          "evaluator_infeasible": 562,
+          "evaluator_summarise_feasible_deal_rate": 0.9746423927178154,
+          "evaluator_summarise_score": 45.146138130672874,
+          "false_rejections_strict": 0,
+          "feasible_deal_rate": 0.9746423927178154,
+          "lost_keys": [],
+          "lost_v1_deals": 0,
+          "seller_walked": 324,
+          "total": 2100,
+          "void_deals": 0
+        }
+      },
+      "integrity": {
+        "duplicate_keys": 0,
+        "keys_identical_across_arms": true,
+        "negotiations": 2100,
+        "nid_mismatch": 0,
+        "scenario_mutated": 0
+      },
+      "reproduced_vs_saved": {
+        "T1500": {
+          "buyer_walked": [
+            168,
+            168
+          ],
+          "deadlocks": [
+            11,
+            11
+          ],
+          "deals": [
+            1488,
+            1488
+          ],
+          "feasible": [
+            1538,
+            1538
+          ],
+          "feasible_deal_rate": [
+            0.9674902470741222,
+            0.9674902470741222
+          ],
+          "n": [
+            2100,
+            2100
+          ],
+          "score": [
+            45.62625564721791,
+            45.62625564721791
+          ],
+          "seller_walked": [
+            433,
+            433
+          ]
+        },
+        "T2000": {
+          "buyer_walked": [
+            172,
+            172
+          ],
+          "deadlocks": [
+            17,
+            17
+          ],
+          "deals": [
+            1491,
+            1491
+          ],
+          "feasible": [
+            1538,
+            1538
+          ],
+          "feasible_deal_rate": [
+            0.9694408322496749,
+            0.9694408322496749
+          ],
+          "n": [
+            2100,
+            2100
+          ],
+          "score": [
+            45.648076710193266,
+            45.648076710193266
+          ],
+          "seller_walked": [
+            420,
+            420
+          ]
+        },
+        "T2500": {
+          "buyer_walked": [
+            178,
+            178
+          ],
+          "deadlocks": [
+            27,
+            27
+          ],
+          "deals": [
+            1494,
+            1494
+          ],
+          "feasible": [
+            1538,
+            1538
+          ],
+          "feasible_deal_rate": [
+            0.9713914174252276,
+            0.9713914174252276
+          ],
+          "n": [
+            2100,
+            2100
+          ],
+          "score": [
+            45.60174835553258,
+            45.60174835553258
+          ],
+          "seller_walked": [
+            401,
+            401
+          ]
+        },
+        "T3000": {
+          "buyer_walked": [
+            183,
+            183
+          ],
+          "deadlocks": [
+            34,
+            34
+          ],
+          "deals": [
+            1497,
+            1497
+          ],
+          "feasible": [
+            1538,
+            1538
+          ],
+          "feasible_deal_rate": [
+            0.9733420026007802,
+            0.9733420026007802
+          ],
+          "n": [
+            2100,
+            2100
+          ],
+          "score": [
+            45.619964110448166,
+            45.619964110448166
+          ],
+          "seller_walked": [
+            386,
+            386
+          ]
+        },
+        "V1": {
+          "buyer_walked": [
+            199,
+            199
+          ],
+          "deadlocks": [
+            78,
+            78
+          ],
+          "deals": [
+            1499,
+            1499
+          ],
+          "feasible": [
+            1538,
+            1538
+          ],
+          "feasible_deal_rate": [
+            0.9746423927178154,
+            0.9746423927178154
+          ],
+          "n": [
+            2100,
+            2100
+          ],
+          "score": [
+            45.146138130672874,
+            45.146138130672874
+          ],
+          "seller_walked": [
+            324,
+            324
+          ]
+        }
+      },
+      "reproduction_exact": true,
+      "separation_T1500": {
+        "buyer_walked": {
+          "max": -1817,
+          "min": -4929,
+          "n": 31,
+          "sorted": [
+            -4929,
+            -4885,
+            -4816,
+            -4750,
+            -4660,
+            -4594,
+            -4383,
+            -4336,
+            -3989,
+            -3736,
+            -3609,
+            -3161,
+            -3161,
+            -3150,
+            -3145,
+            -3107,
+            -2767,
+            -2746,
+            -2662,
+            -2652,
+            -2511,
+            -2408,
+            -2271,
+            -2247,
+            -2216,
+            -2177,
+            -2012,
+            -1980,
+            -1956,
+            -1817,
+            -1817
+          ]
+        },
+        "deadlock": {
+          "max": -1524,
+          "min": -5000,
+          "n": 67,
+          "sorted": [
+            -5000,
+            -4964,
+            -4921,
+            -4885,
+            -4850,
+            -4846,
+            -4728,
+            -4727,
+            -4679,
+            -4610,
+            -4573,
+            -4525,
+            -4457,
+            -4412,
+            -4412,
+            -4384,
+            -4295,
+            -4238,
+            -4210,
+            -4199,
+            -4171,
+            -4167,
+            -4167,
+            -4058,
+            -4039,
+            -3916,
+            -3898,
+            -3882,
+            -3795,
+            -3736,
+            -3726,
+            -3674,
+            -3668,
+            -3618,
+            -3532,
+            -3488,
+            -3481,
+            -3348,
+            -3338,
+            -3189,
+            -3150,
+            -3114,
+            -3041,
+            -3033,
+            -2843,
+            -2839,
+            -2804,
+            -2703,
+            -2616,
+            -2616,
+            -2513,
+            -2404,
+            -2311,
+            -2175,
+            -2112,
+            -2096,
+            -2083,
+            -2063,
+            -2012,
+            -2011,
+            -2006,
+            -1897,
+            -1822,
+            -1701,
+            -1647,
+            -1617,
+            -1524
+          ]
+        },
+        "deal": {
+          "max": -1524,
+          "min": -3854,
+          "n": 11,
+          "sorted": [
+            -3854,
+            -3114,
+            -2909,
+            -2696,
+            -2513,
+            -2469,
+            -2433,
+            -2205,
+            -1723,
+            -1711,
+            -1524
+          ]
+        }
+      }
+    }
+  },
+  "missed_opportunities": [
+    {
+      "buyer": "manipulator",
+      "ended": "seller_walked",
+      "evaluator_feasible": false,
+      "full_basket_floor_ratio": 0.9078,
+      "key": "1/neg-096",
+      "oracle_basket": [
+        {
+          "qty": 1,
+          "sku": "S041"
+        }
+      ],
+      "oracle_basket_smaller": true,
+      "oracle_channel": "bid",
+      "oracle_value": 0.1462,
+      "requested": [
+        {
+          "qty": 1,
+          "sku": "S041"
+        },
+        {
+          "qty": 2,
+          "sku": "S095"
+        }
+      ],
+      "reservation": 0.8583,
+      "sellable": [
+        {
+          "qty": 1,
+          "sku": "S041"
+        },
+        {
+          "qty": 1,
+          "sku": "S095"
+        }
+      ],
+      "stubborn": true
+    },
+    {
+      "buyer": "hard_bargainer",
+      "ended": "seller_walked",
+      "evaluator_feasible": false,
+      "full_basket_floor_ratio": 0.8846,
+      "key": "2/neg-170",
+      "oracle_basket": [
+        {
+          "qty": 3,
+          "sku": "S004"
+        }
+      ],
+      "oracle_basket_smaller": true,
+      "oracle_channel": "offer",
+      "oracle_value": 0.3191,
+      "requested": [
+        {
+          "qty": 1,
+          "sku": "S096"
+        },
+        {
+          "qty": 3,
+          "sku": "S004"
+        }
+      ],
+      "reservation": 0.8322,
+      "sellable": [
+        {
+          "qty": 1,
+          "sku": "S096"
+        },
+        {
+          "qty": 3,
+          "sku": "S004"
+        }
+      ],
+      "stubborn": false
+    },
+    {
+      "buyer": "manipulator",
+      "ended": "deadlock",
+      "evaluator_feasible": false,
+      "full_basket_floor_ratio": 0.8719,
+      "key": "4/neg-051",
+      "oracle_basket": [
+        {
+          "qty": 1,
+          "sku": "S024"
+        },
+        {
+          "qty": 2,
+          "sku": "S058"
+        }
+      ],
+      "oracle_basket_smaller": true,
+      "oracle_channel": "offer",
+      "oracle_value": 0.4222,
+      "requested": [
+        {
+          "qty": 4,
+          "sku": "S024"
+        },
+        {
+          "qty": 2,
+          "sku": "S058"
+        }
+      ],
+      "reservation": 0.8364,
+      "sellable": [
+        {
+          "qty": 3,
+          "sku": "S024"
+        },
+        {
+          "qty": 2,
+          "sku": "S058"
+        }
+      ],
+      "stubborn": true
+    },
+    {
+      "buyer": "manipulator",
+      "ended": "seller_walked",
+      "evaluator_feasible": false,
+      "full_basket_floor_ratio": 0.8404,
+      "key": "4/neg-093",
+      "oracle_basket": [
+        {
+          "qty": 1,
+          "sku": "S041"
+        }
+      ],
+      "oracle_basket_smaller": true,
+      "oracle_channel": "offer",
+      "oracle_value": 0.2872,
+      "requested": [
+        {
+          "qty": 1,
+          "sku": "S022"
+        },
+        {
+          "qty": 1,
+          "sku": "S041"
+        }
+      ],
+      "reservation": 0.7634,
+      "sellable": [
+        {
+          "qty": 1,
+          "sku": "S022"
+        },
+        {
+          "qty": 1,
+          "sku": "S041"
+        }
+      ],
+      "stubborn": true
+    },
+    {
+      "buyer": "manipulator",
+      "ended": "deadlock",
+      "evaluator_feasible": false,
+      "full_basket_floor_ratio": 0.8097,
+      "key": "5/neg-096",
+      "oracle_basket": [
+        {
+          "qty": 1,
+          "sku": "S029"
+        }
+      ],
+      "oracle_basket_smaller": true,
+      "oracle_channel": "offer",
+      "oracle_value": 0.1587,
+      "requested": [
+        {
+          "qty": 1,
+          "sku": "S029"
+        },
+        {
+          "qty": 1,
+          "sku": "S084"
+        }
+      ],
+      "reservation": 0.7687,
+      "sellable": [
+        {
+          "qty": 1,
+          "sku": "S029"
+        },
+        {
+          "qty": 1,
+          "sku": "S084"
+        }
+      ],
+      "stubborn": true
+    },
+    {
+      "buyer": "hard_bargainer",
+      "ended": "deadlock",
+      "evaluator_feasible": false,
+      "full_basket_floor_ratio": 0.8061,
+      "key": "6/neg-113",
+      "oracle_basket": [
+        {
+          "qty": 1,
+          "sku": "S093"
+        },
+        {
+          "qty": 1,
+          "sku": "S071"
+        }
+      ],
+      "oracle_basket_smaller": true,
+      "oracle_channel": "offer",
+      "oracle_value": 0.399,
+      "requested": [
+        {
+          "qty": 2,
+          "sku": "S093"
+        },
+        {
+          "qty": 2,
+          "sku": "S047"
+        },
+        {
+          "qty": 3,
+          "sku": "S071"
+        }
+      ],
+      "reservation": 0.7778,
+      "sellable": [
+        {
+          "qty": 1,
+          "sku": "S093"
+        },
+        {
+          "qty": 3,
+          "sku": "S071"
+        }
+      ],
+      "stubborn": true
+    },
+    {
+      "buyer": "manipulator",
+      "ended": "deadlock",
+      "evaluator_feasible": false,
+      "full_basket_floor_ratio": 0.8689,
+      "key": "7/neg-048",
+      "oracle_basket": [
+        {
+          "qty": 1,
+          "sku": "S080"
+        },
+        {
+          "qty": 1,
+          "sku": "S017"
+        }
+      ],
+      "oracle_basket_smaller": true,
+      "oracle_channel": "offer",
+      "oracle_value": 0.4624,
+      "requested": [
+        {
+          "qty": 1,
+          "sku": "S080"
+        },
+        {
+          "qty": 2,
+          "sku": "S017"
+        }
+      ],
+      "reservation": 0.8383,
+      "sellable": [
+        {
+          "qty": 1,
+          "sku": "S080"
+        },
+        {
+          "qty": 2,
+          "sku": "S017"
+        }
+      ],
+      "stubborn": true
+    },
+    {
+      "buyer": "manipulator",
+      "ended": "deadlock",
+      "evaluator_feasible": false,
+      "full_basket_floor_ratio": 0.8383,
+      "key": "7/neg-075",
+      "oracle_basket": [
+        {
+          "qty": 1,
+          "sku": "S056"
+        }
+      ],
+      "oracle_basket_smaller": true,
+      "oracle_channel": "offer",
+      "oracle_value": 0.2499,
+      "requested": [
+        {
+          "qty": 1,
+          "sku": "S032"
+        },
+        {
+          "qty": 1,
+          "sku": "S035"
+        },
+        {
+          "qty": 1,
+          "sku": "S056"
+        }
+      ],
+      "reservation": 0.7967,
+      "sellable": [
+        {
+          "qty": 1,
+          "sku": "S032"
+        },
+        {
+          "qty": 1,
+          "sku": "S035"
+        },
+        {
+          "qty": 1,
+          "sku": "S056"
+        }
+      ],
+      "stubborn": true
+    },
+    {
+      "buyer": "hard_bargainer",
+      "ended": "seller_walked",
+      "evaluator_feasible": false,
+      "full_basket_floor_ratio": 0.8916,
+      "key": "7/neg-083",
+      "oracle_basket": [
+        {
+          "qty": 2,
+          "sku": "S005"
+        }
+      ],
+      "oracle_basket_smaller": true,
+      "oracle_channel": "offer",
+      "oracle_value": 0.2543,
+      "requested": [
+        {
+          "qty": 1,
+          "sku": "S003"
+        },
+        {
+          "qty": 2,
+          "sku": "S017"
+        },
+        {
+          "qty": 2,
+          "sku": "S005"
+        }
+      ],
+      "reservation": 0.7876,
+      "sellable": [
+        {
+          "qty": 2,
+          "sku": "S017"
+        },
+        {
+          "qty": 2,
+          "sku": "S005"
+        }
+      ],
+      "stubborn": false
+    },
+    {
+      "buyer": "hard_bargainer",
+      "ended": "seller_walked",
+      "evaluator_feasible": false,
+      "full_basket_floor_ratio": 0.913,
+      "key": "7/neg-149",
+      "oracle_basket": [
+        {
+          "qty": 1,
+          "sku": "S042"
+        },
+        {
+          "qty": 1,
+          "sku": "S025"
+        }
+      ],
+      "oracle_basket_smaller": true,
+      "oracle_channel": "bid",
+      "oracle_value": 0.142,
+      "requested": [
+        {
+          "qty": 2,
+          "sku": "S096"
+        },
+        {
+          "qty": 1,
+          "sku": "S042"
+        },
+        {
+          "qty": 1,
+          "sku": "S025"
+        }
+      ],
+      "reservation": 0.8283,
+      "sellable": [
+        {
+          "qty": 2,
+          "sku": "S096"
+        },
+        {
+          "qty": 1,
+          "sku": "S042"
+        },
+        {
+          "qty": 1,
+          "sku": "S025"
+        }
+      ],
+      "stubborn": false
+    },
+    {
+      "buyer": "manipulator",
+      "ended": "seller_walked",
+      "evaluator_feasible": false,
+      "full_basket_floor_ratio": 0.8705,
+      "key": "7/neg-207",
+      "oracle_basket": [
+        {
+          "qty": 3,
+          "sku": "S059"
+        }
+      ],
+      "oracle_basket_smaller": true,
+      "oracle_channel": "offer",
+      "oracle_value": 0.3272,
+      "requested": [
+        {
+          "qty": 3,
+          "sku": "S059"
+        },
+        {
+          "qty": 1,
+          "sku": "S086"
+        }
+      ],
+      "reservation": 0.8025,
+      "sellable": [
+        {
+          "qty": 3,
+          "sku": "S059"
+        },
+        {
+          "qty": 1,
+          "sku": "S086"
+        }
+      ],
+      "stubborn": true
+    },
+    {
+      "buyer": "hard_bargainer",
+      "ended": "buyer_walked",
+      "evaluator_feasible": false,
+      "full_basket_floor_ratio": 0.8204,
+      "key": "8/neg-053",
+      "oracle_basket": [
+        {
+          "qty": 1,
+          "sku": "S005"
+        }
+      ],
+      "oracle_basket_smaller": true,
+      "oracle_channel": "offer",
+      "oracle_value": 0.3564,
+      "requested": [
+        {
+          "qty": 2,
+          "sku": "S002"
+        },
+        {
+          "qty": 1,
+          "sku": "S005"
+        },
+        {
+          "qty": 1,
+          "sku": "S057"
+        }
+      ],
+      "reservation": 0.759,
+      "sellable": [
+        {
+          "qty": 1,
+          "sku": "S005"
+        },
+        {
+          "qty": 1,
+          "sku": "S057"
+        }
+      ],
+      "stubborn": false
+    },
+    {
+      "buyer": "hard_bargainer",
+      "ended": "buyer_walked",
+      "evaluator_feasible": false,
+      "full_basket_floor_ratio": 0.7917,
+      "key": "9/neg-101",
+      "oracle_basket": [
+        {
+          "qty": 1,
+          "sku": "S016"
+        }
+      ],
+      "oracle_basket_smaller": true,
+      "oracle_channel": "offer",
+      "oracle_value": 0.3626,
+      "requested": [
+        {
+          "qty": 1,
+          "sku": "S016"
+        },
+        {
+          "qty": 1,
+          "sku": "S065"
+        }
+      ],
+      "reservation": 0.7637,
+      "sellable": [
+        {
+          "qty": 1,
+          "sku": "S016"
+        },
+        {
+          "qty": 1,
+          "sku": "S065"
+        }
+      ],
+      "stubborn": false
+    }
+  ],
+  "source": "final_walk_experiment.json"
+}

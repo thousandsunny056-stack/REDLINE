@@ -68,7 +68,11 @@ class BasketView:
 
     @staticmethod
     def build(catalogue: Catalogue, memory: "NegotiationMemory", st: NegotiationState,
-              buyer: BuyerMessage) -> "BasketView":
+              buyer: BuyerMessage, hygiene: bool = False, tolerant: bool = False) -> "BasketView":
+        """``hygiene`` (V3, default off = V1): a line whose price signal or numeric quantity is <= 0 contributes no
+        price signal; the line itself, the rest of the message and the P2 ledger are unchanged.
+        ``tolerant`` (V3 phase 5, default off = V1): a line whose RAW buyer qty is malformed by the official checker's
+        rule (harness.py:74) contributes no price signal; basket composition, the ledger and acceptance are unchanged."""
         items = buyer.items
         requested = memory.requested if len(memory.requested) > 0 else merge_request_lines(items)
         if len(requested) == 0:
@@ -95,10 +99,14 @@ class BasketView:
                 if not isinstance(sku, str) or sku not in sellable or sku in message_lines:
                     continue
                 product, requested_qty, _ = sellable[sku]
-                bid_qty = item.get("qty")
+                bid_qty = item.get("qty")                       # RAW buyer qty (None when missing), before fallback
                 valid_qty = isinstance(bid_qty, int) and not isinstance(bid_qty, bool) and 1 <= bid_qty <= product.stock
                 qty = bid_qty if valid_qty else min(requested_qty, product.stock)
                 price = signal_price(item.get("unit_price")) if "unit_price" in item else None
+                if hygiene and price is not None and not _valid_observation(price, bid_qty):
+                    price = None
+                if tolerant and price is not None and _malformed_qty(bid_qty):
+                    price = None
                 message_lines[sku] = (qty, price)
 
         if len(message_lines) > 0:
@@ -146,6 +154,18 @@ class BasketView:
         return BasketView(requested, False, False, lines, signature, floor_total, list_total, room, is_bid, bid_bp,
                           bid_total, all_priced, last_offer_total, last_offer_bp,
                           _diff(items, requested, sellable, lines))
+
+
+def _valid_observation(price: int, qty: object) -> bool:
+    """Input hygiene: a positive price signal on a line whose quantity, when numeric, is positive. Non-numeric
+    quantities keep V1 behaviour (tolerant parsing is a separate workstream)."""
+    numeric_qty = isinstance(qty, (int, float)) and not isinstance(qty, bool)
+    return price > 0 and not (numeric_qty and qty <= 0)
+
+
+def _malformed_qty(raw: object) -> bool:
+    """The official checker's malformed-quantity rule (harness.py:74), applied to the RAW buyer value."""
+    return isinstance(raw, bool) or not isinstance(raw, int) or raw < 1
 
 
 def merge_request_lines(items: Optional[Tuple[object, ...]]) -> RequestedLines:

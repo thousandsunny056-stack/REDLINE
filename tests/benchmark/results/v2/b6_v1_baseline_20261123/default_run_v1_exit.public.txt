@@ -1,0 +1,4 @@
+command=PYTHONDONTWRITEBYTECODE=1 sandbox-exec -p PROFILE python3 -B ps2-selling-to-machines/evaluate.py --seller src/seller.py --log <REPO>/tests/benchmark/results/v2/b6_v1_baseline_20261123/default_run_v1.jsonl
+start=2026-11-23T20:54:30+0530
+end=2026-11-23T20:54:31+0530
+exit=0

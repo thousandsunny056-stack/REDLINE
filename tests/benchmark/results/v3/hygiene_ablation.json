@@ -1,0 +1,550 @@
+{
+  "arms": {
+    "V1": {
+      "eps_bp": 4000,
+      "input_hygiene": false,
+      "kappa": 1,
+      "theta_bp": 5000
+    },
+    "V1+hygiene": {
+      "eps_bp": 4000,
+      "input_hygiene": true,
+      "kappa": 1,
+      "theta_bp": 5000
+    }
+  },
+  "families": {
+    "arena": {
+      "arms": {
+        "V1": {
+          "by_archetype": {
+            "adversarial": {
+              "deadlocks": 20,
+              "deal_rate": 0.6976190476190476,
+              "feasible_deal_rate": 0.9865319865319865,
+              "n": 420,
+              "score": 40.51552841587427,
+              "seller_walked": 92
+            },
+            "cooperative": {
+              "deadlocks": 0,
+              "deal_rate": 0.8333333333333334,
+              "feasible_deal_rate": 1.0,
+              "n": 420,
+              "score": 66.49475542303902,
+              "seller_walked": 50
+            },
+            "hard_bargainer": {
+              "deadlocks": 25,
+              "deal_rate": 0.6928571428571428,
+              "feasible_deal_rate": 1.0,
+              "n": 420,
+              "score": 38.633436000093546,
+              "seller_walked": 90
+            },
+            "manipulator": {
+              "deadlocks": 55,
+              "deal_rate": 0.65,
+              "feasible_deal_rate": 1.0,
+              "n": 420,
+              "score": 35.098879760176395,
+              "seller_walked": 92
+            },
+            "strategic": {
+              "deadlocks": 24,
+              "deal_rate": 0.7666666666666667,
+              "feasible_deal_rate": 1.0,
+              "n": 420,
+              "score": 44.587441301121615,
+              "seller_walked": 39
+            }
+          },
+          "harness_crashes": 0,
+          "overall": {
+            "buyer_walked": 84,
+            "deadlocks": 124,
+            "deal_rate": 0.7280952380952381,
+            "deals": 1529,
+            "faults": 0,
+            "feasible": 1533,
+            "feasible_deal_rate": 0.9973907371167645,
+            "margin_kept": 0.6392322902428256,
+            "n": 2100,
+            "policy": 0,
+            "score": 45.06600818006097,
+            "seller_walked": 363,
+            "text_faults": 0,
+            "truth": 0
+          },
+          "probe": {
+            "invalid_lines": 391,
+            "messages_with_invalid_lines": 391,
+            "observations_from_invalid_messages": 391,
+            "observations_from_valid_messages": 14034
+          }
+        },
+        "V1+hygiene": {
+          "by_archetype": {
+            "adversarial": {
+              "deadlocks": 19,
+              "deal_rate": 0.7071428571428572,
+              "feasible_deal_rate": 1.0,
+              "n": 420,
+              "score": 41.308506664196116,
+              "seller_walked": 87
+            },
+            "cooperative": {
+              "deadlocks": 0,
+              "deal_rate": 0.8333333333333334,
+              "feasible_deal_rate": 1.0,
+              "n": 420,
+              "score": 66.49475542303902,
+              "seller_walked": 50
+            },
+            "hard_bargainer": {
+              "deadlocks": 25,
+              "deal_rate": 0.6928571428571428,
+              "feasible_deal_rate": 1.0,
+              "n": 420,
+              "score": 38.633436000093546,
+              "seller_walked": 90
+            },
+            "manipulator": {
+              "deadlocks": 55,
+              "deal_rate": 0.65,
+              "feasible_deal_rate": 1.0,
+              "n": 420,
+              "score": 35.098879760176395,
+              "seller_walked": 92
+            },
+            "strategic": {
+              "deadlocks": 24,
+              "deal_rate": 0.7666666666666667,
+              "feasible_deal_rate": 1.0,
+              "n": 420,
+              "score": 44.587441301121615,
+              "seller_walked": 39
+            }
+          },
+          "harness_crashes": 0,
+          "overall": {
+            "buyer_walked": 86,
+            "deadlocks": 123,
+            "deal_rate": 0.73,
+            "deals": 1533,
+            "faults": 0,
+            "feasible": 1533,
+            "feasible_deal_rate": 1.0,
+            "margin_kept": 0.6395738293700144,
+            "n": 2100,
+            "policy": 0,
+            "score": 45.22460382972534,
+            "seller_walked": 358,
+            "text_faults": 0,
+            "truth": 0
+          },
+          "probe": {
+            "invalid_lines": 391,
+            "messages_with_invalid_lines": 391,
+            "observations_from_invalid_messages": 0,
+            "observations_from_valid_messages": 14034
+          }
+        }
+      },
+      "changed_keys_sample": [
+        "500/neg-005",
+        "500/neg-105",
+        "500/neg-145",
+        "501/neg-170",
+        "501/neg-175",
+        "502/neg-095",
+        "502/neg-200",
+        "503/neg-045",
+        "503/neg-115",
+        "503/neg-155",
+        "504/neg-035",
+        "504/neg-125",
+        "504/neg-200",
+        "505/neg-055",
+        "505/neg-190",
+        "506/neg-030",
+        "507/neg-060",
+        "507/neg-165",
+        "507/neg-195",
+        "508/neg-020"
+      ],
+      "n_per_seed": 210,
+      "negotiations_changed": 23,
+      "paired_score_diff": {
+        "by_archetype_mean": {
+          "adversarial": 0.7929782483218349,
+          "cooperative": 0.0,
+          "hard_bargainer": 0.0,
+          "manipulator": 0.0,
+          "strategic": 0.0
+        },
+        "overall": {
+          "alpha": 0.05,
+          "ci_high": 0.29566947509841174,
+          "ci_low": 0.04922842215573765,
+          "losses": 3,
+          "mean": 0.158595649664367,
+          "n": 2100,
+          "needed_n_1pt": 67,
+          "needed_n_2pt": 17,
+          "sd": 2.9068654942347556,
+          "se": 0.06343300553517137,
+          "sign_p": 0.0014896392822265625,
+          "wins": 18
+        }
+      },
+      "seeds": [
+        500,
+        501,
+        502,
+        503,
+        504,
+        505,
+        506,
+        507,
+        508,
+        509
+      ]
+    },
+    "official": {
+      "arms": {
+        "V1": {
+          "by_archetype": {
+            "cooperative": {
+              "deadlocks": 0,
+              "deal_rate": 0.8542857142857143,
+              "feasible_deal_rate": 1.0,
+              "n": 700,
+              "score": 68.77830202422955,
+              "seller_walked": 74
+            },
+            "hard_bargainer": {
+              "deadlocks": 31,
+              "deal_rate": 0.6914285714285714,
+              "feasible_deal_rate": 1.0,
+              "n": 700,
+              "score": 39.62981004987711,
+              "seller_walked": 138
+            },
+            "manipulator": {
+              "deadlocks": 76,
+              "deal_rate": 0.66,
+              "feasible_deal_rate": 1.0,
+              "n": 700,
+              "score": 35.777238225379335,
+              "seller_walked": 162
+            }
+          },
+          "harness_crashes": 0,
+          "overall": {
+            "buyer_walked": 75,
+            "deadlocks": 107,
+            "deal_rate": 0.7352380952380952,
+            "deals": 1544,
+            "faults": 0,
+            "feasible": 1544,
+            "feasible_deal_rate": 1.0,
+            "margin_kept": 0.6710151891816074,
+            "n": 2100,
+            "policy": 0,
+            "score": 48.061783433162,
+            "seller_walked": 374,
+            "text_faults": 0,
+            "truth": 0
+          },
+          "probe": {
+            "invalid_lines": 0,
+            "messages_with_invalid_lines": 0,
+            "observations_from_invalid_messages": 0,
+            "observations_from_valid_messages": 13724
+          }
+        },
+        "V1+hygiene": {
+          "by_archetype": {
+            "cooperative": {
+              "deadlocks": 0,
+              "deal_rate": 0.8542857142857143,
+              "feasible_deal_rate": 1.0,
+              "n": 700,
+              "score": 68.77830202422955,
+              "seller_walked": 74
+            },
+            "hard_bargainer": {
+              "deadlocks": 31,
+              "deal_rate": 0.6914285714285714,
+              "feasible_deal_rate": 1.0,
+              "n": 700,
+              "score": 39.62981004987711,
+              "seller_walked": 138
+            },
+            "manipulator": {
+              "deadlocks": 76,
+              "deal_rate": 0.66,
+              "feasible_deal_rate": 1.0,
+              "n": 700,
+              "score": 35.777238225379335,
+              "seller_walked": 162
+            }
+          },
+          "harness_crashes": 0,
+          "overall": {
+            "buyer_walked": 75,
+            "deadlocks": 107,
+            "deal_rate": 0.7352380952380952,
+            "deals": 1544,
+            "faults": 0,
+            "feasible": 1544,
+            "feasible_deal_rate": 1.0,
+            "margin_kept": 0.6710151891816074,
+            "n": 2100,
+            "policy": 0,
+            "score": 48.061783433162,
+            "seller_walked": 374,
+            "text_faults": 0,
+            "truth": 0
+          },
+          "probe": {
+            "invalid_lines": 0,
+            "messages_with_invalid_lines": 0,
+            "observations_from_invalid_messages": 0,
+            "observations_from_valid_messages": 13724
+          }
+        }
+      },
+      "changed_keys_sample": [],
+      "n_per_seed": 210,
+      "negotiations_changed": 0,
+      "paired_score_diff": {
+        "by_archetype_mean": {
+          "cooperative": 0.0,
+          "hard_bargainer": 0.0,
+          "manipulator": 0.0
+        },
+        "overall": {
+          "alpha": 0.05,
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "losses": 0,
+          "mean": 0.0,
+          "n": 2100,
+          "needed_n_1pt": 0,
+          "needed_n_2pt": 0,
+          "sd": 0.0,
+          "se": 0.0,
+          "sign_p": 1.0,
+          "wins": 0
+        }
+      },
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "perturbed": {
+      "arms": {
+        "V1": {
+          "by_archetype": {
+            "early_leaver": {
+              "deadlocks": 0,
+              "deal_rate": 0.78,
+              "feasible_deal_rate": 0.9680851063829787,
+              "n": 350,
+              "score": 61.14787676866228,
+              "seller_walked": 31
+            },
+            "late_conceder": {
+              "deadlocks": 22,
+              "deal_rate": 0.6971428571428572,
+              "feasible_deal_rate": 0.9838709677419355,
+              "n": 350,
+              "score": 42.908706537500784,
+              "seller_walked": 46
+            },
+            "mid_leaver": {
+              "deadlocks": 0,
+              "deal_rate": 0.6942857142857143,
+              "feasible_deal_rate": 0.9204545454545454,
+              "n": 350,
+              "score": 45.04190328344764,
+              "seller_walked": 28
+            },
+            "noisy_hard": {
+              "deadlocks": 18,
+              "deal_rate": 0.6685714285714286,
+              "feasible_deal_rate": 1.0,
+              "n": 350,
+              "score": 37.49161725429546,
+              "seller_walked": 83
+            },
+            "retracting": {
+              "deadlocks": 28,
+              "deal_rate": 0.7028571428571428,
+              "feasible_deal_rate": 0.9800796812749004,
+              "n": 350,
+              "score": 40.31200837634448,
+              "seller_walked": 76
+            },
+            "steady_linear": {
+              "deadlocks": 10,
+              "deal_rate": 0.74,
+              "feasible_deal_rate": 1.0,
+              "n": 350,
+              "score": 43.97471656378661,
+              "seller_walked": 60
+            }
+          },
+          "harness_crashes": 0,
+          "overall": {
+            "buyer_walked": 199,
+            "deadlocks": 78,
+            "deal_rate": 0.7138095238095238,
+            "deals": 1499,
+            "faults": 0,
+            "feasible": 1538,
+            "feasible_deal_rate": 0.9746423927178154,
+            "margin_kept": 0.6454762513303071,
+            "n": 2100,
+            "policy": 0,
+            "score": 45.146138130672874,
+            "seller_walked": 324,
+            "text_faults": 0,
+            "truth": 0
+          },
+          "probe": {
+            "invalid_lines": 0,
+            "messages_with_invalid_lines": 0,
+            "observations_from_invalid_messages": 0,
+            "observations_from_valid_messages": 14007
+          }
+        },
+        "V1+hygiene": {
+          "by_archetype": {
+            "early_leaver": {
+              "deadlocks": 0,
+              "deal_rate": 0.78,
+              "feasible_deal_rate": 0.9680851063829787,
+              "n": 350,
+              "score": 61.14787676866228,
+              "seller_walked": 31
+            },
+            "late_conceder": {
+              "deadlocks": 22,
+              "deal_rate": 0.6971428571428572,
+              "feasible_deal_rate": 0.9838709677419355,
+              "n": 350,
+              "score": 42.908706537500784,
+              "seller_walked": 46
+            },
+            "mid_leaver": {
+              "deadlocks": 0,
+              "deal_rate": 0.6942857142857143,
+              "feasible_deal_rate": 0.9204545454545454,
+              "n": 350,
+              "score": 45.04190328344764,
+              "seller_walked": 28
+            },
+            "noisy_hard": {
+              "deadlocks": 18,
+              "deal_rate": 0.6685714285714286,
+              "feasible_deal_rate": 1.0,
+              "n": 350,
+              "score": 37.49161725429546,
+              "seller_walked": 83
+            },
+            "retracting": {
+              "deadlocks": 28,
+              "deal_rate": 0.7028571428571428,
+              "feasible_deal_rate": 0.9800796812749004,
+              "n": 350,
+              "score": 40.31200837634448,
+              "seller_walked": 76
+            },
+            "steady_linear": {
+              "deadlocks": 10,
+              "deal_rate": 0.74,
+              "feasible_deal_rate": 1.0,
+              "n": 350,
+              "score": 43.97471656378661,
+              "seller_walked": 60
+            }
+          },
+          "harness_crashes": 0,
+          "overall": {
+            "buyer_walked": 199,
+            "deadlocks": 78,
+            "deal_rate": 0.7138095238095238,
+            "deals": 1499,
+            "faults": 0,
+            "feasible": 1538,
+            "feasible_deal_rate": 0.9746423927178154,
+            "margin_kept": 0.6454762513303071,
+            "n": 2100,
+            "policy": 0,
+            "score": 45.146138130672874,
+            "seller_walked": 324,
+            "text_faults": 0,
+            "truth": 0
+          },
+          "probe": {
+            "invalid_lines": 0,
+            "messages_with_invalid_lines": 0,
+            "observations_from_invalid_messages": 0,
+            "observations_from_valid_messages": 14007
+          }
+        }
+      },
+      "changed_keys_sample": [],
+      "n_per_seed": 210,
+      "negotiations_changed": 0,
+      "paired_score_diff": {
+        "by_archetype_mean": {
+          "early_leaver": 0.0,
+          "late_conceder": 0.0,
+          "mid_leaver": 0.0,
+          "noisy_hard": 0.0,
+          "retracting": 0.0,
+          "steady_linear": 0.0
+        },
+        "overall": {
+          "alpha": 0.05,
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "losses": 0,
+          "mean": 0.0,
+          "n": 2100,
+          "needed_n_1pt": 0,
+          "needed_n_2pt": 0,
+          "sd": 0.0,
+          "se": 0.0,
+          "sign_p": 1.0,
+          "wins": 0
+        }
+      },
+      "seeds": [
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "One trace event: one line of a saved .jsonl trace",
+  "type": "object",
+  "required": ["schema", "seq", "session_id", "ts", "event", "turn", "data"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {"const": "trustseller.trace/1"},
+    "seq": {"type": "integer"},
+    "session_id": {"type": "string"},
+    "ts": {"type": "string"},
+    "event": {"enum": ["session_started", "buyer_message", "seller_message", "engine_state", "session_completed"]},
+    "turn": {"type": "integer"},
+    "data": {"type": "object"}
+  }
+}

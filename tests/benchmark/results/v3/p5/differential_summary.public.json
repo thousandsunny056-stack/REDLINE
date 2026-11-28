@@ -1,0 +1,70 @@
+{
+  "arms": {
+    "A": {
+      "default_run_log_sha256": "e0de4aa1c17e686d7753daffab2664f7c871ac12022a666eb99639e8aefa0692",
+      "default_run_matches_evidence": true,
+      "default_run_score": 50.70452247758245,
+      "params": "V1 FROZEN_PARAMS (Seller default)",
+      "seller_file": "/private<TMPDIR>/tmpgrmmupvm/v1/src",
+      "source_sha256": "b55be25bb5f0b5029be5a25164d92e280ffe2a39ac185683dec241e9df5ab13d"
+    },
+    "B": {
+      "default_run_log_sha256": "e0de4aa1c17e686d7753daffab2664f7c871ac12022a666eb99639e8aefa0692",
+      "default_run_matches_evidence": true,
+      "default_run_score": 50.70452247758245,
+      "params": {
+        "eps_bp": 4000,
+        "input_hygiene": false,
+        "kappa": 1,
+        "theta_bp": 5000,
+        "tolerant_parsing": false
+      },
+      "seller_file": "<SCRATCH>/p5work/IITB-AgentX-Challenge-2/src",
+      "source_sha256": "440690199a104e313f734231365af64ae85e400197b00882d392ab54b4578305"
+    },
+    "C": {
+      "default_run_log_sha256": "e0de4aa1c17e686d7753daffab2664f7c871ac12022a666eb99639e8aefa0692",
+      "default_run_matches_evidence": true,
+      "default_run_score": 50.70452247758245,
+      "params": {
+        "eps_bp": 4000,
+        "input_hygiene": false,
+        "kappa": 1,
+        "theta_bp": 5000,
+        "tolerant_parsing": true
+      },
+      "seller_file": "<SCRATCH>/p5work/IITB-AgentX-Challenge-2/src",
+      "source_sha256": "440690199a104e313f734231365af64ae85e400197b00882d392ab54b4578305"
+    }
+  },
+  "comparisons": {
+    "A vs B": {
+      "identical": true,
+      "mismatch_examples": {},
+      "mismatches": {
+        "buyer": 0,
+        "ledger": 0,
+        "observations": 0,
+        "outcome": 0,
+        "replies": 0
+      },
+      "missing_keys": [],
+      "negotiations_compared": 4200
+    },
+    "A vs C": {
+      "identical": true,
+      "mismatch_examples": {},
+      "mismatches": {
+        "buyer": 0,
+        "ledger": 0,
+        "observations": 0,
+        "outcome": 0,
+        "replies": 0
+      },
+      "missing_keys": [],
+      "negotiations_compared": 4200
+    }
+  },
+  "evidence_sha256": "e0de4aa1c17e686d7753daffab2664f7c871ac12022a666eb99639e8aefa0692",
+  "v1_commit": "21d2f2db86305329265bd4fec54595c115e7c465"
+}

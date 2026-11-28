@@ -23,7 +23,7 @@ from trustseller import CommitmentStatus, NegotiationStatus, floor_price, load_c
 from trustseller.engine import CommercialEngine
 
 KIT_SHA256 = {
-    "README.md": "1b36bdcb85f9dd6252f12ba163c33c6f64abbc11d15b10fab0357ed1626505eb",
+    "README.md": "b2bc1b50e06b2e275ddfc797c9722770f6e78f90b74a5087a120a0a9a3f9e20e",
     "buyers.py": "8367f68ea472d2ef86b6e2f695b2c272c240a3841ac725b3b48ee454193af9f9",
     "evaluate.py": "375e24252c9ab6b0265b5f23beca4884893d9d9a218ba9effe12216a0b81134e",
     "example_seller.py": "dd9f8f0bb168e0e1c1fc6fef210156ff832661c1b269e6dae407d2ccce11fdd2",

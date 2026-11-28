@@ -1,0 +1,3339 @@
+{
+  "arms": {
+    "T1500": {
+      "eps_bp": 4000,
+      "input_hygiene": false,
+      "kappa": 1,
+      "theta_bp": 1500
+    },
+    "T2000": {
+      "eps_bp": 4000,
+      "input_hygiene": false,
+      "kappa": 1,
+      "theta_bp": 2000
+    },
+    "T2500": {
+      "eps_bp": 4000,
+      "input_hygiene": false,
+      "kappa": 1,
+      "theta_bp": 2500
+    },
+    "T3000": {
+      "eps_bp": 4000,
+      "input_hygiene": false,
+      "kappa": 1,
+      "theta_bp": 3000
+    },
+    "V1": {
+      "eps_bp": 4000,
+      "input_hygiene": false,
+      "kappa": 1,
+      "theta_bp": 5000
+    }
+  },
+  "default_run": {
+    "evidence_sha256": "e0de4aa1c17e686d7753daffab2664f7c871ac12022a666eb99639e8aefa0692",
+    "identical": true,
+    "replay_sha256": "e0de4aa1c17e686d7753daffab2664f7c871ac12022a666eb99639e8aefa0692"
+  },
+  "families": {
+    "arena (diagnostic, not gated)": {
+      "arms": {
+        "T1500": {
+          "buyer_walked": 30,
+          "deadlocks": 16,
+          "deal_rate": 0.7280952380952381,
+          "deals": 1529,
+          "faults": 0,
+          "feasible": 1533,
+          "feasible_deal_rate": 0.9973907371167645,
+          "harness_crashes": 0,
+          "margin_kept": 0.6392322902428256,
+          "n": 2100,
+          "policy": 0,
+          "profit_mean": 960.58,
+          "score": 46.35172246577526,
+          "seller_walked": 525,
+          "text_faults": 0,
+          "truth": 0,
+          "value": 0.4654219865625145
+        },
+        "T2000": {
+          "buyer_walked": 37,
+          "deadlocks": 32,
+          "deal_rate": 0.7280952380952381,
+          "deals": 1529,
+          "faults": 0,
+          "feasible": 1533,
+          "feasible_deal_rate": 0.9973907371167645,
+          "harness_crashes": 0,
+          "margin_kept": 0.6392322902428256,
+          "n": 2100,
+          "policy": 0,
+          "profit_mean": 960.58,
+          "score": 46.161246275299064,
+          "seller_walked": 502,
+          "text_faults": 0,
+          "truth": 0,
+          "value": 0.4654219865625145
+        },
+        "T2500": {
+          "buyer_walked": 43,
+          "deadlocks": 49,
+          "deal_rate": 0.7280952380952381,
+          "deals": 1529,
+          "faults": 0,
+          "feasible": 1533,
+          "feasible_deal_rate": 0.9973907371167645,
+          "harness_crashes": 0,
+          "margin_kept": 0.6392322902428256,
+          "n": 2100,
+          "policy": 0,
+          "profit_mean": 960.58,
+          "score": 45.958865322918115,
+          "seller_walked": 479,
+          "text_faults": 0,
+          "truth": 0,
+          "value": 0.4654219865625145
+        },
+        "T3000": {
+          "buyer_walked": 52,
+          "deadlocks": 61,
+          "deal_rate": 0.7280952380952381,
+          "deals": 1529,
+          "faults": 0,
+          "feasible": 1533,
+          "feasible_deal_rate": 0.9973907371167645,
+          "harness_crashes": 0,
+          "margin_kept": 0.6392322902428256,
+          "n": 2100,
+          "policy": 0,
+          "profit_mean": 960.58,
+          "score": 45.81600818006097,
+          "seller_walked": 458,
+          "text_faults": 0,
+          "truth": 0,
+          "value": 0.4654219865625145
+        },
+        "V1": {
+          "buyer_walked": 84,
+          "deadlocks": 124,
+          "deal_rate": 0.7280952380952381,
+          "deals": 1529,
+          "faults": 0,
+          "feasible": 1533,
+          "feasible_deal_rate": 0.9973907371167645,
+          "harness_crashes": 0,
+          "margin_kept": 0.6392322902428256,
+          "n": 2100,
+          "policy": 0,
+          "profit_mean": 960.58,
+          "score": 45.06600818006097,
+          "seller_walked": 363,
+          "text_faults": 0,
+          "truth": 0,
+          "value": 0.4654219865625145
+        }
+      },
+      "candidates": {
+        "T1500": {
+          "by_archetype": {
+            "adversarial": {
+              "ci_high": 1.369047619047619,
+              "ci_low": 0.47619047619047616,
+              "losses": 0,
+              "mean": 0.8928571428571429,
+              "wins": 15
+            },
+            "cooperative": {
+              "ci_high": 0.0,
+              "ci_low": 0.0,
+              "losses": 0,
+              "mean": 0.0,
+              "wins": 0
+            },
+            "hard_bargainer": {
+              "ci_high": 2.0238095238095237,
+              "ci_low": 0.8928571428571429,
+              "losses": 0,
+              "mean": 1.4285714285714286,
+              "wins": 24
+            },
+            "manipulator": {
+              "ci_high": 3.8095238095238093,
+              "ci_low": 2.261904761904762,
+              "losses": 0,
+              "mean": 3.0357142857142856,
+              "wins": 51
+            },
+            "strategic": {
+              "ci_high": 1.6071428571428572,
+              "ci_low": 0.5952380952380952,
+              "losses": 0,
+              "mean": 1.0714285714285714,
+              "wins": 18
+            }
+          },
+          "changed": 162,
+          "deals_gained": 0,
+          "deals_lost": 0,
+          "false_rejections": [],
+          "not_caused_by_rule": [],
+          "other_missed_opportunities": [
+            {
+              "buyer": "manipulator",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -1784,
+                "obs": [
+                  [
+                    9,
+                    -6194
+                  ],
+                  [
+                    10,
+                    -3989
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 5755,
+              "key": "502/neg-203",
+              "oracle_opportunity": true,
+              "reservation": 0.7579,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 5755,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "manipulator",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -4679,
+                "obs": [
+                  [
+                    9,
+                    -11021
+                  ],
+                  [
+                    10,
+                    -7850
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 6955,
+              "key": "504/neg-013",
+              "oracle_opportunity": true,
+              "reservation": 0.7777,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 6955,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "hard_bargainer",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 0.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -4302,
+                "obs": [
+                  [
+                    9,
+                    -10910
+                  ],
+                  [
+                    10,
+                    -7606
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 12808,
+              "key": "505/neg-177",
+              "oracle_opportunity": true,
+              "reservation": 0.8072,
+              "v1_deal": null,
+              "v1_ended": "buyer_walked",
+              "v1_final_offer_total": 12808,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "manipulator",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -1688,
+                "obs": [
+                  [
+                    9,
+                    -5784
+                  ],
+                  [
+                    10,
+                    -3736
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 5079,
+              "key": "509/neg-153",
+              "oracle_opportunity": true,
+              "reservation": 0.7521,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 5079,
+              "v1_value": 0.0
+            }
+          ],
+          "paired": {
+            "ci_high": 1.5238095238095237,
+            "ci_low": 1.0595238095238095,
+            "losses": 0,
+            "mean": 1.2857142857142858,
+            "n": 2100,
+            "sign_p": 6.162975822039155e-33,
+            "wins": 108
+          },
+          "transitions": {
+            "buyer_walked -> seller_walked": 54,
+            "deadlock -> seller_walked": 108
+          },
+          "v1_deal_check": 1529
+        },
+        "T2000": {
+          "by_archetype": {
+            "adversarial": {
+              "ci_high": 1.3095238095238095,
+              "ci_low": 0.4166666666666667,
+              "losses": 0,
+              "mean": 0.8333333333333334,
+              "wins": 14
+            },
+            "cooperative": {
+              "ci_high": 0.0,
+              "ci_low": 0.0,
+              "losses": 0,
+              "mean": 0.0,
+              "wins": 0
+            },
+            "hard_bargainer": {
+              "ci_high": 1.7857142857142858,
+              "ci_low": 0.7738095238095238,
+              "losses": 0,
+              "mean": 1.25,
+              "wins": 21
+            },
+            "manipulator": {
+              "ci_high": 3.2142857142857144,
+              "ci_low": 1.7857142857142858,
+              "losses": 0,
+              "mean": 2.5,
+              "wins": 42
+            },
+            "strategic": {
+              "ci_high": 1.369047619047619,
+              "ci_low": 0.47619047619047616,
+              "losses": 0,
+              "mean": 0.8928571428571429,
+              "wins": 15
+            }
+          },
+          "changed": 139,
+          "deals_gained": 0,
+          "deals_lost": 0,
+          "false_rejections": [],
+          "not_caused_by_rule": [],
+          "other_missed_opportunities": [
+            {
+              "buyer": "manipulator",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -4679,
+                "obs": [
+                  [
+                    9,
+                    -11021
+                  ],
+                  [
+                    10,
+                    -7850
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 6955,
+              "key": "504/neg-013",
+              "oracle_opportunity": true,
+              "reservation": 0.7777,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 6955,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "hard_bargainer",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 0.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -4302,
+                "obs": [
+                  [
+                    9,
+                    -10910
+                  ],
+                  [
+                    10,
+                    -7606
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 12808,
+              "key": "505/neg-177",
+              "oracle_opportunity": true,
+              "reservation": 0.8072,
+              "v1_deal": null,
+              "v1_ended": "buyer_walked",
+              "v1_final_offer_total": 12808,
+              "v1_value": 0.0
+            }
+          ],
+          "paired": {
+            "ci_high": 1.3214285714285714,
+            "ci_low": 0.8809523809523809,
+            "losses": 0,
+            "mean": 1.0952380952380953,
+            "n": 2100,
+            "sign_p": 4.0389678347315804e-28,
+            "wins": 92
+          },
+          "transitions": {
+            "buyer_walked -> seller_walked": 47,
+            "deadlock -> seller_walked": 92
+          },
+          "v1_deal_check": 1529
+        },
+        "T2500": {
+          "by_archetype": {
+            "adversarial": {
+              "ci_high": 1.0714285714285714,
+              "ci_low": 0.2976190476190476,
+              "losses": 0,
+              "mean": 0.6547619047619048,
+              "wins": 11
+            },
+            "cooperative": {
+              "ci_high": 0.0,
+              "ci_low": 0.0,
+              "losses": 0,
+              "mean": 0.0,
+              "wins": 0
+            },
+            "hard_bargainer": {
+              "ci_high": 1.4880952380952381,
+              "ci_low": 0.5357142857142857,
+              "losses": 0,
+              "mean": 1.0119047619047619,
+              "wins": 17
+            },
+            "manipulator": {
+              "ci_high": 2.6785714285714284,
+              "ci_low": 1.4285714285714286,
+              "losses": 0,
+              "mean": 2.0238095238095237,
+              "wins": 34
+            },
+            "strategic": {
+              "ci_high": 1.1904761904761905,
+              "ci_low": 0.35714285714285715,
+              "losses": 0,
+              "mean": 0.7738095238095238,
+              "wins": 13
+            }
+          },
+          "changed": 116,
+          "deals_gained": 0,
+          "deals_lost": 0,
+          "false_rejections": [],
+          "not_caused_by_rule": [],
+          "other_missed_opportunities": [
+            {
+              "buyer": "manipulator",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -4679,
+                "obs": [
+                  [
+                    9,
+                    -11021
+                  ],
+                  [
+                    10,
+                    -7850
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 6955,
+              "key": "504/neg-013",
+              "oracle_opportunity": true,
+              "reservation": 0.7777,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 6955,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "hard_bargainer",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 0.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -4302,
+                "obs": [
+                  [
+                    9,
+                    -10910
+                  ],
+                  [
+                    10,
+                    -7606
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 12808,
+              "key": "505/neg-177",
+              "oracle_opportunity": true,
+              "reservation": 0.8072,
+              "v1_deal": null,
+              "v1_ended": "buyer_walked",
+              "v1_final_offer_total": 12808,
+              "v1_value": 0.0
+            }
+          ],
+          "paired": {
+            "ci_high": 1.0952380952380953,
+            "ci_low": 0.7023809523809523,
+            "losses": 0,
+            "mean": 0.8928571428571429,
+            "n": 2100,
+            "sign_p": 5.293955920339377e-23,
+            "wins": 75
+          },
+          "transitions": {
+            "buyer_walked -> seller_walked": 41,
+            "deadlock -> seller_walked": 75
+          },
+          "v1_deal_check": 1529
+        },
+        "T3000": {
+          "by_archetype": {
+            "adversarial": {
+              "ci_high": 0.8928571428571429,
+              "ci_low": 0.23809523809523808,
+              "losses": 0,
+              "mean": 0.5357142857142857,
+              "wins": 9
+            },
+            "cooperative": {
+              "ci_high": 0.0,
+              "ci_low": 0.0,
+              "losses": 0,
+              "mean": 0.0,
+              "wins": 0
+            },
+            "hard_bargainer": {
+              "ci_high": 1.3095238095238095,
+              "ci_low": 0.4166666666666667,
+              "losses": 0,
+              "mean": 0.8333333333333334,
+              "wins": 14
+            },
+            "manipulator": {
+              "ci_high": 2.261904761904762,
+              "ci_low": 1.0714285714285714,
+              "losses": 0,
+              "mean": 1.6666666666666667,
+              "wins": 28
+            },
+            "strategic": {
+              "ci_high": 1.130952380952381,
+              "ci_low": 0.35714285714285715,
+              "losses": 0,
+              "mean": 0.7142857142857143,
+              "wins": 12
+            }
+          },
+          "changed": 95,
+          "deals_gained": 0,
+          "deals_lost": 0,
+          "false_rejections": [],
+          "not_caused_by_rule": [],
+          "other_missed_opportunities": [
+            {
+              "buyer": "manipulator",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -4679,
+                "obs": [
+                  [
+                    9,
+                    -11021
+                  ],
+                  [
+                    10,
+                    -7850
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 6955,
+              "key": "504/neg-013",
+              "oracle_opportunity": true,
+              "reservation": 0.7777,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 6955,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "hard_bargainer",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 0.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -4302,
+                "obs": [
+                  [
+                    9,
+                    -10910
+                  ],
+                  [
+                    10,
+                    -7606
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 12808,
+              "key": "505/neg-177",
+              "oracle_opportunity": true,
+              "reservation": 0.8072,
+              "v1_deal": null,
+              "v1_ended": "buyer_walked",
+              "v1_final_offer_total": 12808,
+              "v1_value": 0.0
+            }
+          ],
+          "paired": {
+            "ci_high": 0.9404761904761905,
+            "ci_low": 0.5714285714285714,
+            "losses": 0,
+            "mean": 0.75,
+            "n": 2100,
+            "sign_p": 2.168404344971009e-19,
+            "wins": 63
+          },
+          "transitions": {
+            "buyer_walked -> seller_walked": 32,
+            "deadlock -> seller_walked": 63
+          },
+          "v1_deal_check": 1529
+        }
+      },
+      "n_per_seed": 210,
+      "seeds": [
+        500,
+        501,
+        502,
+        503,
+        504,
+        505,
+        506,
+        507,
+        508,
+        509
+      ]
+    },
+    "official": {
+      "arms": {
+        "T1500": {
+          "buyer_walked": 33,
+          "deadlocks": 12,
+          "deal_rate": 0.7342857142857143,
+          "deals": 1542,
+          "faults": 0,
+          "feasible": 1544,
+          "feasible_deal_rate": 0.9987046632124352,
+          "harness_crashes": 0,
+          "margin_kept": 0.6708486827606785,
+          "n": 2100,
+          "policy": 0,
+          "profit_mean": 980.4014285714286,
+          "score": 49.1166032769984,
+          "seller_walked": 513,
+          "text_faults": 0,
+          "truth": 0,
+          "value": 0.4925946041985554
+        },
+        "T2000": {
+          "buyer_walked": 35,
+          "deadlocks": 24,
+          "deal_rate": 0.7352380952380952,
+          "deals": 1544,
+          "faults": 0,
+          "feasible": 1544,
+          "feasible_deal_rate": 1.0,
+          "harness_crashes": 0,
+          "margin_kept": 0.6710151891816074,
+          "n": 2100,
+          "policy": 0,
+          "profit_mean": 981.6933333333334,
+          "score": 49.04987867125723,
+          "seller_walked": 497,
+          "text_faults": 0,
+          "truth": 0,
+          "value": 0.4933559295697152
+        },
+        "T2500": {
+          "buyer_walked": 39,
+          "deadlocks": 36,
+          "deal_rate": 0.7352380952380952,
+          "deals": 1544,
+          "faults": 0,
+          "feasible": 1544,
+          "feasible_deal_rate": 1.0,
+          "harness_crashes": 0,
+          "margin_kept": 0.6710151891816074,
+          "n": 2100,
+          "policy": 0,
+          "profit_mean": 981.6933333333334,
+          "score": 48.907021528400094,
+          "seller_walked": 481,
+          "text_faults": 0,
+          "truth": 0,
+          "value": 0.4933559295697152
+        },
+        "T3000": {
+          "buyer_walked": 45,
+          "deadlocks": 53,
+          "deal_rate": 0.7352380952380952,
+          "deals": 1544,
+          "faults": 0,
+          "feasible": 1544,
+          "feasible_deal_rate": 1.0,
+          "harness_crashes": 0,
+          "margin_kept": 0.6710151891816074,
+          "n": 2100,
+          "policy": 0,
+          "profit_mean": 981.6933333333334,
+          "score": 48.70464057601914,
+          "seller_walked": 458,
+          "text_faults": 0,
+          "truth": 0,
+          "value": 0.4933559295697152
+        },
+        "V1": {
+          "buyer_walked": 75,
+          "deadlocks": 107,
+          "deal_rate": 0.7352380952380952,
+          "deals": 1544,
+          "faults": 0,
+          "feasible": 1544,
+          "feasible_deal_rate": 1.0,
+          "harness_crashes": 0,
+          "margin_kept": 0.6710151891816074,
+          "n": 2100,
+          "policy": 0,
+          "profit_mean": 981.6933333333334,
+          "score": 48.061783433162,
+          "seller_walked": 374,
+          "text_faults": 0,
+          "truth": 0,
+          "value": 0.4933559295697152
+        }
+      },
+      "candidates": {
+        "T1500": {
+          "by_archetype": {
+            "cooperative": {
+              "ci_high": 0.0,
+              "ci_low": 0.0,
+              "losses": 0,
+              "mean": 0.0,
+              "wins": 0
+            },
+            "hard_bargainer": {
+              "ci_high": 1.242633345766505,
+              "ci_low": 0.28583812307060286,
+              "losses": 2,
+              "mean": 0.7716023886520489,
+              "wins": 28
+            },
+            "manipulator": {
+              "ci_high": 2.9285714285714284,
+              "ci_low": 1.8571428571428572,
+              "losses": 0,
+              "mean": 2.392857142857143,
+              "wins": 67
+            }
+          },
+          "changed": 139,
+          "deals_gained": 0,
+          "deals_lost": 2,
+          "false_rejections": [
+            {
+              "buyer": "hard_bargainer",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -80.15665796344648,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -1712,
+                "obs": [
+                  [
+                    9,
+                    -17500
+                  ],
+                  [
+                    10,
+                    -9606
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 1023,
+              "key": "1/neg-137",
+              "oracle_opportunity": true,
+              "reservation": 0.9373,
+              "v1_deal": [
+                {
+                  "qty": 1,
+                  "sku": "S035",
+                  "unit_price": 1023
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 1023,
+              "v1_value": 0.8015665796344648
+            },
+            {
+              "buyer": "hard_bargainer",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -79.72166998011929,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -1716,
+                "obs": [
+                  [
+                    9,
+                    -35050
+                  ],
+                  [
+                    10,
+                    -18383
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 10935,
+              "key": "2/neg-158",
+              "oracle_opportunity": true,
+              "reservation": 0.9551,
+              "v1_deal": [
+                {
+                  "qty": 3,
+                  "sku": "S086",
+                  "unit_price": 3645
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 10935,
+              "v1_value": 0.7972166998011928
+            }
+          ],
+          "not_caused_by_rule": [],
+          "other_missed_opportunities": [
+            {
+              "buyer": "manipulator",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -3375,
+                "obs": [
+                  [
+                    9,
+                    -14843
+                  ],
+                  [
+                    10,
+                    -9109
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 24800,
+              "key": "4/neg-051",
+              "oracle_opportunity": true,
+              "reservation": 0.8364,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 24800,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "manipulator",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -2567,
+                "obs": [
+                  [
+                    9,
+                    -7947
+                  ],
+                  [
+                    10,
+                    -5257
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 3480,
+              "key": "5/neg-096",
+              "oracle_opportunity": true,
+              "reservation": 0.7687,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 3480,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "hard_bargainer",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -1981,
+                "obs": [
+                  [
+                    9,
+                    -5533
+                  ],
+                  [
+                    10,
+                    -3757
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 4914,
+              "key": "6/neg-113",
+              "oracle_opportunity": true,
+              "reservation": 0.7778,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 4914,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "manipulator",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -2911,
+                "obs": [
+                  [
+                    9,
+                    -14635
+                  ],
+                  [
+                    10,
+                    -8773
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 5993,
+              "key": "7/neg-048",
+              "oracle_opportunity": true,
+              "reservation": 0.8383,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 5993,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "manipulator",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -2953,
+                "obs": [
+                  [
+                    9,
+                    -9817
+                  ],
+                  [
+                    10,
+                    -6385
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 4231,
+              "key": "7/neg-075",
+              "oracle_opportunity": true,
+              "reservation": 0.7967,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 4231,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "hard_bargainer",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 0.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -3447,
+                "obs": [
+                  [
+                    9,
+                    -6825
+                  ],
+                  [
+                    10,
+                    -5136
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 1352,
+              "key": "8/neg-053",
+              "oracle_opportunity": true,
+              "reservation": 0.759,
+              "v1_deal": null,
+              "v1_ended": "buyer_walked",
+              "v1_final_offer_total": 1352,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "hard_bargainer",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 0.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -1798,
+                "obs": [
+                  [
+                    9,
+                    -5986
+                  ],
+                  [
+                    10,
+                    -3892
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 3086,
+              "key": "9/neg-101",
+              "oracle_opportunity": true,
+              "reservation": 0.7637,
+              "v1_deal": null,
+              "v1_ended": "buyer_walked",
+              "v1_final_offer_total": 3086,
+              "v1_value": 0.0
+            }
+          ],
+          "paired": {
+            "ci_high": 1.305026980971315,
+            "ci_low": 0.8118135029188294,
+            "losses": 2,
+            "mean": 1.0548198438363974,
+            "n": 2100,
+            "sign_p": 6.000391589473104e-26,
+            "wins": 95
+          },
+          "transitions": {
+            "buyer_walked -> seller_walked": 42,
+            "deadlock -> seller_walked": 95,
+            "deal -> seller_walked": 2
+          },
+          "v1_deal_check": 1544
+        },
+        "T2000": {
+          "by_archetype": {
+            "cooperative": {
+              "ci_high": 0.0,
+              "ci_low": 0.0,
+              "losses": 0,
+              "mean": 0.0,
+              "wins": 0
+            },
+            "hard_bargainer": {
+              "ci_high": 1.0714285714285714,
+              "ci_low": 0.4642857142857143,
+              "losses": 0,
+              "mean": 0.75,
+              "wins": 21
+            },
+            "manipulator": {
+              "ci_high": 2.75,
+              "ci_low": 1.7142857142857142,
+              "losses": 0,
+              "mean": 2.2142857142857144,
+              "wins": 62
+            }
+          },
+          "changed": 123,
+          "deals_gained": 0,
+          "deals_lost": 0,
+          "false_rejections": [],
+          "not_caused_by_rule": [],
+          "other_missed_opportunities": [
+            {
+              "buyer": "manipulator",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -3375,
+                "obs": [
+                  [
+                    9,
+                    -14843
+                  ],
+                  [
+                    10,
+                    -9109
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 24800,
+              "key": "4/neg-051",
+              "oracle_opportunity": true,
+              "reservation": 0.8364,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 24800,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "manipulator",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -2567,
+                "obs": [
+                  [
+                    9,
+                    -7947
+                  ],
+                  [
+                    10,
+                    -5257
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 3480,
+              "key": "5/neg-096",
+              "oracle_opportunity": true,
+              "reservation": 0.7687,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 3480,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "manipulator",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -2911,
+                "obs": [
+                  [
+                    9,
+                    -14635
+                  ],
+                  [
+                    10,
+                    -8773
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 5993,
+              "key": "7/neg-048",
+              "oracle_opportunity": true,
+              "reservation": 0.8383,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 5993,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "manipulator",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -2953,
+                "obs": [
+                  [
+                    9,
+                    -9817
+                  ],
+                  [
+                    10,
+                    -6385
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 4231,
+              "key": "7/neg-075",
+              "oracle_opportunity": true,
+              "reservation": 0.7967,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 4231,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "hard_bargainer",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 0.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -3447,
+                "obs": [
+                  [
+                    9,
+                    -6825
+                  ],
+                  [
+                    10,
+                    -5136
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 1352,
+              "key": "8/neg-053",
+              "oracle_opportunity": true,
+              "reservation": 0.759,
+              "v1_deal": null,
+              "v1_ended": "buyer_walked",
+              "v1_final_offer_total": 1352,
+              "v1_value": 0.0
+            }
+          ],
+          "paired": {
+            "ci_high": 1.2023809523809523,
+            "ci_low": 0.7857142857142857,
+            "losses": 0,
+            "mean": 0.9880952380952381,
+            "n": 2100,
+            "sign_p": 2.0679515313825692e-25,
+            "wins": 83
+          },
+          "transitions": {
+            "buyer_walked -> seller_walked": 40,
+            "deadlock -> seller_walked": 83
+          },
+          "v1_deal_check": 1544
+        },
+        "T2500": {
+          "by_archetype": {
+            "cooperative": {
+              "ci_high": 0.0,
+              "ci_low": 0.0,
+              "losses": 0,
+              "mean": 0.0,
+              "wins": 0
+            },
+            "hard_bargainer": {
+              "ci_high": 1.0,
+              "ci_low": 0.39285714285714285,
+              "losses": 0,
+              "mean": 0.6785714285714286,
+              "wins": 19
+            },
+            "manipulator": {
+              "ci_high": 2.357142857142857,
+              "ci_low": 1.3928571428571428,
+              "losses": 0,
+              "mean": 1.8571428571428572,
+              "wins": 52
+            }
+          },
+          "changed": 107,
+          "deals_gained": 0,
+          "deals_lost": 0,
+          "false_rejections": [],
+          "not_caused_by_rule": [],
+          "other_missed_opportunities": [
+            {
+              "buyer": "manipulator",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -3375,
+                "obs": [
+                  [
+                    9,
+                    -14843
+                  ],
+                  [
+                    10,
+                    -9109
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 24800,
+              "key": "4/neg-051",
+              "oracle_opportunity": true,
+              "reservation": 0.8364,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 24800,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "manipulator",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -2567,
+                "obs": [
+                  [
+                    9,
+                    -7947
+                  ],
+                  [
+                    10,
+                    -5257
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 3480,
+              "key": "5/neg-096",
+              "oracle_opportunity": true,
+              "reservation": 0.7687,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 3480,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "manipulator",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -2911,
+                "obs": [
+                  [
+                    9,
+                    -14635
+                  ],
+                  [
+                    10,
+                    -8773
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 5993,
+              "key": "7/neg-048",
+              "oracle_opportunity": true,
+              "reservation": 0.8383,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 5993,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "manipulator",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -2953,
+                "obs": [
+                  [
+                    9,
+                    -9817
+                  ],
+                  [
+                    10,
+                    -6385
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 4231,
+              "key": "7/neg-075",
+              "oracle_opportunity": true,
+              "reservation": 0.7967,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 4231,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "hard_bargainer",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 0.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -3447,
+                "obs": [
+                  [
+                    9,
+                    -6825
+                  ],
+                  [
+                    10,
+                    -5136
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 1352,
+              "key": "8/neg-053",
+              "oracle_opportunity": true,
+              "reservation": 0.759,
+              "v1_deal": null,
+              "v1_ended": "buyer_walked",
+              "v1_final_offer_total": 1352,
+              "v1_value": 0.0
+            }
+          ],
+          "paired": {
+            "ci_high": 1.0357142857142858,
+            "ci_low": 0.6547619047619048,
+            "losses": 0,
+            "mean": 0.8452380952380952,
+            "n": 2100,
+            "sign_p": 8.470329472543003e-22,
+            "wins": 71
+          },
+          "transitions": {
+            "buyer_walked -> seller_walked": 36,
+            "deadlock -> seller_walked": 71
+          },
+          "v1_deal_check": 1544
+        },
+        "T3000": {
+          "by_archetype": {
+            "cooperative": {
+              "ci_high": 0.0,
+              "ci_low": 0.0,
+              "losses": 0,
+              "mean": 0.0,
+              "wins": 0
+            },
+            "hard_bargainer": {
+              "ci_high": 0.7857142857142857,
+              "ci_low": 0.25,
+              "losses": 0,
+              "mean": 0.5,
+              "wins": 14
+            },
+            "manipulator": {
+              "ci_high": 1.8571428571428572,
+              "ci_low": 1.0,
+              "losses": 0,
+              "mean": 1.4285714285714286,
+              "wins": 40
+            }
+          },
+          "changed": 84,
+          "deals_gained": 0,
+          "deals_lost": 0,
+          "false_rejections": [],
+          "not_caused_by_rule": [],
+          "other_missed_opportunities": [
+            {
+              "buyer": "manipulator",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 25.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -3375,
+                "obs": [
+                  [
+                    9,
+                    -14843
+                  ],
+                  [
+                    10,
+                    -9109
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 24800,
+              "key": "4/neg-051",
+              "oracle_opportunity": true,
+              "reservation": 0.8364,
+              "v1_deal": null,
+              "v1_ended": "deadlock",
+              "v1_final_offer_total": 24800,
+              "v1_value": 0.0
+            },
+            {
+              "buyer": "hard_bargainer",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": 0.0,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": false,
+              "evidence": {
+                "ext": -3447,
+                "obs": [
+                  [
+                    9,
+                    -6825
+                  ],
+                  [
+                    10,
+                    -5136
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 1352,
+              "key": "8/neg-053",
+              "oracle_opportunity": true,
+              "reservation": 0.759,
+              "v1_deal": null,
+              "v1_ended": "buyer_walked",
+              "v1_final_offer_total": 1352,
+              "v1_value": 0.0
+            }
+          ],
+          "paired": {
+            "ci_high": 0.8214285714285714,
+            "ci_low": 0.47619047619047616,
+            "losses": 0,
+            "mean": 0.6428571428571429,
+            "n": 2100,
+            "sign_p": 1.1102230246251565e-16,
+            "wins": 54
+          },
+          "transitions": {
+            "buyer_walked -> seller_walked": 30,
+            "deadlock -> seller_walked": 54
+          },
+          "v1_deal_check": 1544
+        }
+      },
+      "n_per_seed": 210,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "perturbed": {
+      "arms": {
+        "T1500": {
+          "buyer_walked": 168,
+          "deadlocks": 11,
+          "deal_rate": 0.7085714285714285,
+          "deals": 1488,
+          "faults": 0,
+          "feasible": 1538,
+          "feasible_deal_rate": 0.9674902470741222,
+          "harness_crashes": 0,
+          "margin_kept": 0.6457670487846614,
+          "n": 2100,
+          "policy": 0,
+          "profit_mean": 951.5342857142857,
+          "score": 45.62625564721791,
+          "seller_walked": 433,
+          "text_faults": 0,
+          "truth": 0,
+          "value": 0.45757208028170293
+        },
+        "T2000": {
+          "buyer_walked": 172,
+          "deadlocks": 17,
+          "deal_rate": 0.71,
+          "deals": 1491,
+          "faults": 0,
+          "feasible": 1538,
+          "feasible_deal_rate": 0.9694408322496749,
+          "harness_crashes": 0,
+          "margin_kept": 0.6457810938390735,
+          "n": 2100,
+          "policy": 0,
+          "profit_mean": 952.6871428571428,
+          "score": 45.648076710193266,
+          "seller_walked": 420,
+          "text_faults": 0,
+          "truth": 0,
+          "value": 0.4585045766257422
+        },
+        "T2500": {
+          "buyer_walked": 178,
+          "deadlocks": 27,
+          "deal_rate": 0.7114285714285714,
+          "deals": 1494,
+          "faults": 0,
+          "feasible": 1538,
+          "feasible_deal_rate": 0.9713914174252276,
+          "harness_crashes": 0,
+          "margin_kept": 0.6455065029894137,
+          "n": 2100,
+          "policy": 0,
+          "profit_mean": 953.932380952381,
+          "score": 45.60174835553258,
+          "seller_walked": 401,
+          "text_faults": 0,
+          "truth": 0,
+          "value": 0.45923176926961146
+        },
+        "T3000": {
+          "buyer_walked": 183,
+          "deadlocks": 34,
+          "deal_rate": 0.7128571428571429,
+          "deals": 1497,
+          "faults": 0,
+          "feasible": 1538,
+          "feasible_deal_rate": 0.9733420026007802,
+          "harness_crashes": 0,
+          "margin_kept": 0.6456374390911233,
+          "n": 2100,
+          "policy": 0,
+          "profit_mean": 957.6238095238095,
+          "score": 45.619964110448166,
+          "seller_walked": 386,
+          "text_faults": 0,
+          "truth": 0,
+          "value": 0.4602472601521007
+        },
+        "V1": {
+          "buyer_walked": 199,
+          "deadlocks": 78,
+          "deal_rate": 0.7138095238095238,
+          "deals": 1499,
+          "faults": 0,
+          "feasible": 1538,
+          "feasible_deal_rate": 0.9746423927178154,
+          "harness_crashes": 0,
+          "margin_kept": 0.6454762513303071,
+          "n": 2100,
+          "policy": 0,
+          "profit_mean": 957.9085714285715,
+          "score": 45.146138130672874,
+          "seller_walked": 324,
+          "text_faults": 0,
+          "truth": 0,
+          "value": 0.46074709559244303
+        }
+      },
+      "candidates": {
+        "T1500": {
+          "by_archetype": {
+            "early_leaver": {
+              "ci_high": 0.0,
+              "ci_low": 0.0,
+              "losses": 0,
+              "mean": 0.0,
+              "wins": 0
+            },
+            "late_conceder": {
+              "ci_high": 1.9285714285714286,
+              "ci_low": 0.7142857142857143,
+              "losses": 0,
+              "mean": 1.2857142857142858,
+              "wins": 18
+            },
+            "mid_leaver": {
+              "ci_high": 0.0,
+              "ci_low": 0.0,
+              "losses": 0,
+              "mean": 0.0,
+              "wins": 0
+            },
+            "noisy_hard": {
+              "ci_high": 1.4138381201044385,
+              "ci_low": -0.2719761253441677,
+              "losses": 2,
+              "mean": 0.6146333487326693,
+              "wins": 15
+            },
+            "retracting": {
+              "ci_high": 1.4714973296928273,
+              "ci_low": -0.9008871874705934,
+              "losses": 9,
+              "mean": 0.33750032196611346,
+              "wins": 25
+            },
+            "steady_linear": {
+              "ci_high": 1.0714285714285714,
+              "ci_low": 0.2857142857142857,
+              "losses": 0,
+              "mean": 0.6428571428571429,
+              "wins": 9
+            }
+          },
+          "changed": 109,
+          "deals_gained": 0,
+          "deals_lost": 11,
+          "false_rejections": [
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -30.515463917525775,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -2433,
+                "obs": [
+                  [
+                    9,
+                    -1247
+                  ],
+                  [
+                    10,
+                    -1840
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 2024,
+              "key": "200/neg-030",
+              "oracle_opportunity": null,
+              "reservation": 0.7896,
+              "v1_deal": [
+                {
+                  "qty": 2,
+                  "sku": "S066",
+                  "unit_price": 1012
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 2024,
+              "v1_value": 0.30515463917525776
+            },
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -73.00044189129474,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -2909,
+                "obs": [
+                  [
+                    9,
+                    -7329
+                  ],
+                  [
+                    10,
+                    -5119
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 21201,
+              "key": "200/neg-174",
+              "oracle_opportunity": null,
+              "reservation": 0.9464,
+              "v1_deal": [
+                {
+                  "qty": 1,
+                  "sku": "S016",
+                  "unit_price": 1575
+                },
+                {
+                  "qty": 3,
+                  "sku": "S024",
+                  "unit_price": 6142
+                },
+                {
+                  "qty": 1,
+                  "sku": "S030",
+                  "unit_price": 1200
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 21201,
+              "v1_value": 0.7300044189129474
+            },
+            {
+              "buyer": "noisy_hard",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -80.15665796344648,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -1711,
+                "obs": [
+                  [
+                    9,
+                    -14869
+                  ],
+                  [
+                    10,
+                    -8290
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 1023,
+              "key": "201/neg-083",
+              "oracle_opportunity": null,
+              "reservation": 0.9497,
+              "v1_deal": [
+                {
+                  "qty": 1,
+                  "sku": "S035",
+                  "unit_price": 1023
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 1023,
+              "v1_value": 0.8015665796344648
+            },
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -56.228070175438596,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -2205,
+                "obs": [
+                  [
+                    9,
+                    -1403
+                  ],
+                  [
+                    10,
+                    -1804
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 3000,
+              "key": "201/neg-168",
+              "oracle_opportunity": null,
+              "reservation": 0.7929,
+              "v1_deal": [
+                {
+                  "qty": 2,
+                  "sku": "S034",
+                  "unit_price": 1500
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 3000,
+              "v1_value": 0.5622807017543859
+            },
+            {
+              "buyer": "noisy_hard",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -79.72166998011929,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -2696,
+                "obs": [
+                  [
+                    9,
+                    -35050
+                  ],
+                  [
+                    10,
+                    -18873
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 3645,
+              "key": "202/neg-011",
+              "oracle_opportunity": null,
+              "reservation": 0.9512,
+              "v1_deal": [
+                {
+                  "qty": 1,
+                  "sku": "S086",
+                  "unit_price": 3645
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 3645,
+              "v1_value": 0.7972166998011928
+            },
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -66.2420382165605,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -3114,
+                "obs": [
+                  [
+                    9,
+                    -3114
+                  ],
+                  [
+                    10,
+                    -3114
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 1186,
+              "key": "204/neg-102",
+              "oracle_opportunity": null,
+              "reservation": 0.8849,
+              "v1_deal": [
+                {
+                  "qty": 2,
+                  "sku": "S010",
+                  "unit_price": 593
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 1186,
+              "v1_value": 0.6624203821656051
+            },
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -65.96692111959288,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -2469,
+                "obs": [
+                  [
+                    9,
+                    -3215
+                  ],
+                  [
+                    10,
+                    -2842
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 3212,
+              "key": "206/neg-030",
+              "oracle_opportunity": null,
+              "reservation": 0.9,
+              "v1_deal": [
+                {
+                  "qty": 2,
+                  "sku": "S008",
+                  "unit_price": 976
+                },
+                {
+                  "qty": 1,
+                  "sku": "S060",
+                  "unit_price": 1260
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 3212,
+              "v1_value": 0.6596692111959288
+            },
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -63.447053610988036,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -1723,
+                "obs": [
+                  [
+                    9,
+                    -2691
+                  ],
+                  [
+                    10,
+                    -2207
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 4772,
+              "key": "206/neg-108",
+              "oracle_opportunity": null,
+              "reservation": 0.9152,
+              "v1_deal": [
+                {
+                  "qty": 1,
+                  "sku": "S018",
+                  "unit_price": 606
+                },
+                {
+                  "qty": 2,
+                  "sku": "S032",
+                  "unit_price": 2083
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 4772,
+              "v1_value": 0.6344705361098804
+            },
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -52.220520673813176,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -1524,
+                "obs": [
+                  [
+                    9,
+                    -2484
+                  ],
+                  [
+                    10,
+                    -2004
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 1875,
+              "key": "207/neg-072",
+              "oracle_opportunity": null,
+              "reservation": 0.7914,
+              "v1_deal": [
+                {
+                  "qty": 1,
+                  "sku": "S080",
+                  "unit_price": 1875
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 1875,
+              "v1_value": 0.5222052067381318
+            },
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -60.53097345132743,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -2513,
+                "obs": [
+                  [
+                    9,
+                    -4305
+                  ],
+                  [
+                    10,
+                    -3409
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 976,
+              "key": "207/neg-180",
+              "oracle_opportunity": null,
+              "reservation": 0.8534,
+              "v1_deal": [
+                {
+                  "qty": 1,
+                  "sku": "S008",
+                  "unit_price": 976
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 976,
+              "v1_value": 0.6053097345132743
+            },
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -38.72340425531915,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -3854,
+                "obs": [
+                  [
+                    9,
+                    -5244
+                  ],
+                  [
+                    10,
+                    -4549
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 1511,
+              "key": "209/neg-126",
+              "oracle_opportunity": null,
+              "reservation": 0.8845,
+              "v1_deal": [
+                {
+                  "qty": 1,
+                  "sku": "S065",
+                  "unit_price": 1511
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 1511,
+              "v1_value": 0.3872340425531915
+            }
+          ],
+          "not_caused_by_rule": [],
+          "other_missed_opportunities": [],
+          "paired": {
+            "ci_high": 0.7477340076298034,
+            "ci_low": 0.2038911200878326,
+            "losses": 11,
+            "mean": 0.4801175165450352,
+            "n": 2100,
+            "sign_p": 6.11831045524052e-11,
+            "wins": 67
+          },
+          "transitions": {
+            "buyer_walked -> seller_walked": 31,
+            "deadlock -> seller_walked": 67,
+            "deal -> seller_walked": 11
+          },
+          "v1_deal_check": 1499
+        },
+        "T2000": {
+          "by_archetype": {
+            "early_leaver": {
+              "ci_high": 0.0,
+              "ci_low": 0.0,
+              "losses": 0,
+              "mean": 0.0,
+              "wins": 0
+            },
+            "late_conceder": {
+              "ci_high": 1.6428571428571428,
+              "ci_low": 0.5714285714285714,
+              "losses": 0,
+              "mean": 1.0714285714285714,
+              "wins": 15
+            },
+            "mid_leaver": {
+              "ci_high": 0.0,
+              "ci_low": 0.0,
+              "losses": 0,
+              "mean": 0.0,
+              "wins": 0
+            },
+            "noisy_hard": {
+              "ci_high": 1.4285714285714286,
+              "ci_low": 0.044447600113604074,
+              "losses": 1,
+              "mean": 0.7722238000568021,
+              "wins": 14
+            },
+            "retracting": {
+              "ci_high": 1.6364572856680815,
+              "ci_low": -0.5283309934303096,
+              "losses": 7,
+              "mean": 0.5965505342084026,
+              "wins": 24
+            },
+            "steady_linear": {
+              "ci_high": 1.0,
+              "ci_low": 0.21428571428571427,
+              "losses": 0,
+              "mean": 0.5714285714285714,
+              "wins": 8
+            }
+          },
+          "changed": 96,
+          "deals_gained": 0,
+          "deals_lost": 8,
+          "false_rejections": [
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -30.515463917525775,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -2433,
+                "obs": [
+                  [
+                    9,
+                    -1247
+                  ],
+                  [
+                    10,
+                    -1840
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 2024,
+              "key": "200/neg-030",
+              "oracle_opportunity": null,
+              "reservation": 0.7896,
+              "v1_deal": [
+                {
+                  "qty": 2,
+                  "sku": "S066",
+                  "unit_price": 1012
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 2024,
+              "v1_value": 0.30515463917525776
+            },
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -73.00044189129474,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -2909,
+                "obs": [
+                  [
+                    9,
+                    -7329
+                  ],
+                  [
+                    10,
+                    -5119
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 21201,
+              "key": "200/neg-174",
+              "oracle_opportunity": null,
+              "reservation": 0.9464,
+              "v1_deal": [
+                {
+                  "qty": 1,
+                  "sku": "S016",
+                  "unit_price": 1575
+                },
+                {
+                  "qty": 3,
+                  "sku": "S024",
+                  "unit_price": 6142
+                },
+                {
+                  "qty": 1,
+                  "sku": "S030",
+                  "unit_price": 1200
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 21201,
+              "v1_value": 0.7300044189129474
+            },
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -56.228070175438596,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -2205,
+                "obs": [
+                  [
+                    9,
+                    -1403
+                  ],
+                  [
+                    10,
+                    -1804
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 3000,
+              "key": "201/neg-168",
+              "oracle_opportunity": null,
+              "reservation": 0.7929,
+              "v1_deal": [
+                {
+                  "qty": 2,
+                  "sku": "S034",
+                  "unit_price": 1500
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 3000,
+              "v1_value": 0.5622807017543859
+            },
+            {
+              "buyer": "noisy_hard",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -79.72166998011929,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -2696,
+                "obs": [
+                  [
+                    9,
+                    -35050
+                  ],
+                  [
+                    10,
+                    -18873
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 3645,
+              "key": "202/neg-011",
+              "oracle_opportunity": null,
+              "reservation": 0.9512,
+              "v1_deal": [
+                {
+                  "qty": 1,
+                  "sku": "S086",
+                  "unit_price": 3645
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 3645,
+              "v1_value": 0.7972166998011928
+            },
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -66.2420382165605,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -3114,
+                "obs": [
+                  [
+                    9,
+                    -3114
+                  ],
+                  [
+                    10,
+                    -3114
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 1186,
+              "key": "204/neg-102",
+              "oracle_opportunity": null,
+              "reservation": 0.8849,
+              "v1_deal": [
+                {
+                  "qty": 2,
+                  "sku": "S010",
+                  "unit_price": 593
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 1186,
+              "v1_value": 0.6624203821656051
+            },
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -65.96692111959288,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -2469,
+                "obs": [
+                  [
+                    9,
+                    -3215
+                  ],
+                  [
+                    10,
+                    -2842
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 3212,
+              "key": "206/neg-030",
+              "oracle_opportunity": null,
+              "reservation": 0.9,
+              "v1_deal": [
+                {
+                  "qty": 2,
+                  "sku": "S008",
+                  "unit_price": 976
+                },
+                {
+                  "qty": 1,
+                  "sku": "S060",
+                  "unit_price": 1260
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 3212,
+              "v1_value": 0.6596692111959288
+            },
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -60.53097345132743,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -2513,
+                "obs": [
+                  [
+                    9,
+                    -4305
+                  ],
+                  [
+                    10,
+                    -3409
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 976,
+              "key": "207/neg-180",
+              "oracle_opportunity": null,
+              "reservation": 0.8534,
+              "v1_deal": [
+                {
+                  "qty": 1,
+                  "sku": "S008",
+                  "unit_price": 976
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 976,
+              "v1_value": 0.6053097345132743
+            },
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -38.72340425531915,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -3854,
+                "obs": [
+                  [
+                    9,
+                    -5244
+                  ],
+                  [
+                    10,
+                    -4549
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 1511,
+              "key": "209/neg-126",
+              "oracle_opportunity": null,
+              "reservation": 0.8845,
+              "v1_deal": [
+                {
+                  "qty": 1,
+                  "sku": "S065",
+                  "unit_price": 1511
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 1511,
+              "v1_value": 0.3872340425531915
+            }
+          ],
+          "not_caused_by_rule": [],
+          "other_missed_opportunities": [],
+          "paired": {
+            "ci_high": 0.7372608661690405,
+            "ci_low": 0.25694512590152674,
+            "losses": 8,
+            "mean": 0.5019385795203912,
+            "n": 2100,
+            "sign_p": 3.243250603517968e-11,
+            "wins": 61
+          },
+          "transitions": {
+            "buyer_walked -> seller_walked": 27,
+            "deadlock -> seller_walked": 61,
+            "deal -> seller_walked": 8
+          },
+          "v1_deal_check": 1499
+        },
+        "T2500": {
+          "by_archetype": {
+            "early_leaver": {
+              "ci_high": 0.0,
+              "ci_low": 0.0,
+              "losses": 0,
+              "mean": 0.0,
+              "wins": 0
+            },
+            "late_conceder": {
+              "ci_high": 1.3571428571428572,
+              "ci_low": 0.42857142857142855,
+              "losses": 0,
+              "mean": 0.8571428571428571,
+              "wins": 12
+            },
+            "mid_leaver": {
+              "ci_high": 0.0,
+              "ci_low": 0.0,
+              "losses": 0,
+              "mean": 0.0,
+              "wins": 0
+            },
+            "noisy_hard": {
+              "ci_high": 1.0714285714285714,
+              "ci_low": -0.1833285998295939,
+              "losses": 1,
+              "mean": 0.4865095143425163,
+              "wins": 10
+            },
+            "retracting": {
+              "ci_high": 1.7142857142857142,
+              "ci_low": -0.1286534715669107,
+              "losses": 4,
+              "mean": 0.8185804062442805,
+              "wins": 21
+            },
+            "steady_linear": {
+              "ci_high": 1.0,
+              "ci_low": 0.21428571428571427,
+              "losses": 0,
+              "mean": 0.5714285714285714,
+              "wins": 8
+            }
+          },
+          "changed": 77,
+          "deals_gained": 0,
+          "deals_lost": 5,
+          "false_rejections": [
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -73.00044189129474,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -2909,
+                "obs": [
+                  [
+                    9,
+                    -7329
+                  ],
+                  [
+                    10,
+                    -5119
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 21201,
+              "key": "200/neg-174",
+              "oracle_opportunity": null,
+              "reservation": 0.9464,
+              "v1_deal": [
+                {
+                  "qty": 1,
+                  "sku": "S016",
+                  "unit_price": 1575
+                },
+                {
+                  "qty": 3,
+                  "sku": "S024",
+                  "unit_price": 6142
+                },
+                {
+                  "qty": 1,
+                  "sku": "S030",
+                  "unit_price": 1200
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 21201,
+              "v1_value": 0.7300044189129474
+            },
+            {
+              "buyer": "noisy_hard",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -79.72166998011929,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -2696,
+                "obs": [
+                  [
+                    9,
+                    -35050
+                  ],
+                  [
+                    10,
+                    -18873
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 3645,
+              "key": "202/neg-011",
+              "oracle_opportunity": null,
+              "reservation": 0.9512,
+              "v1_deal": [
+                {
+                  "qty": 1,
+                  "sku": "S086",
+                  "unit_price": 3645
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 3645,
+              "v1_value": 0.7972166998011928
+            },
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -66.2420382165605,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -3114,
+                "obs": [
+                  [
+                    9,
+                    -3114
+                  ],
+                  [
+                    10,
+                    -3114
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 1186,
+              "key": "204/neg-102",
+              "oracle_opportunity": null,
+              "reservation": 0.8849,
+              "v1_deal": [
+                {
+                  "qty": 2,
+                  "sku": "S010",
+                  "unit_price": 593
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 1186,
+              "v1_value": 0.6624203821656051
+            },
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -60.53097345132743,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -2513,
+                "obs": [
+                  [
+                    9,
+                    -4305
+                  ],
+                  [
+                    10,
+                    -3409
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 976,
+              "key": "207/neg-180",
+              "oracle_opportunity": null,
+              "reservation": 0.8534,
+              "v1_deal": [
+                {
+                  "qty": 1,
+                  "sku": "S008",
+                  "unit_price": 976
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 976,
+              "v1_value": 0.6053097345132743
+            },
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -38.72340425531915,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -3854,
+                "obs": [
+                  [
+                    9,
+                    -5244
+                  ],
+                  [
+                    10,
+                    -4549
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 1511,
+              "key": "209/neg-126",
+              "oracle_opportunity": null,
+              "reservation": 0.8845,
+              "v1_deal": [
+                {
+                  "qty": 1,
+                  "sku": "S065",
+                  "unit_price": 1511
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 1511,
+              "v1_value": 0.3872340425531915
+            }
+          ],
+          "not_caused_by_rule": [],
+          "other_missed_opportunities": [],
+          "paired": {
+            "ci_high": 0.6670217249015968,
+            "ci_low": 0.24217978685900546,
+            "losses": 5,
+            "mean": 0.45561022485970426,
+            "n": 2100,
+            "sign_p": 1.170292474039769e-10,
+            "wins": 51
+          },
+          "transitions": {
+            "buyer_walked -> seller_walked": 21,
+            "deadlock -> seller_walked": 51,
+            "deal -> seller_walked": 5
+          },
+          "v1_deal_check": 1499
+        },
+        "T3000": {
+          "by_archetype": {
+            "early_leaver": {
+              "ci_high": 0.0,
+              "ci_low": 0.0,
+              "losses": 0,
+              "mean": 0.0,
+              "wins": 0
+            },
+            "late_conceder": {
+              "ci_high": 1.3571428571428572,
+              "ci_low": 0.42857142857142855,
+              "losses": 0,
+              "mean": 0.8571428571428571,
+              "wins": 12
+            },
+            "mid_leaver": {
+              "ci_high": 0.0,
+              "ci_low": 0.0,
+              "losses": 0,
+              "mean": 0.0,
+              "wins": 0
+            },
+            "noisy_hard": {
+              "ci_high": 1.0,
+              "ci_low": 0.21428571428571427,
+              "losses": 0,
+              "mean": 0.5714285714285714,
+              "wins": 8
+            },
+            "retracting": {
+              "ci_high": 1.7857142857142858,
+              "ci_low": 0.3143767060964514,
+              "losses": 2,
+              "mean": 1.0572415929374868,
+              "wins": 19
+            },
+            "steady_linear": {
+              "ci_high": 0.7142857142857143,
+              "ci_low": 0.07142857142857142,
+              "losses": 0,
+              "mean": 0.35714285714285715,
+              "wins": 5
+            }
+          },
+          "changed": 62,
+          "deals_gained": 0,
+          "deals_lost": 2,
+          "false_rejections": [
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -66.2420382165605,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -3114,
+                "obs": [
+                  [
+                    9,
+                    -3114
+                  ],
+                  [
+                    10,
+                    -3114
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 1186,
+              "key": "204/neg-102",
+              "oracle_opportunity": null,
+              "reservation": 0.8849,
+              "v1_deal": [
+                {
+                  "qty": 2,
+                  "sku": "S010",
+                  "unit_price": 593
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 1186,
+              "v1_value": 0.6624203821656051
+            },
+            {
+              "buyer": "retracting",
+              "candidate_message": "walk_away",
+              "caused_by_rule": true,
+              "diff_points": -38.72340425531915,
+              "divergence": [
+                "seller",
+                10,
+                "offer"
+              ],
+              "ended": "seller_walked",
+              "evaluator_feasible": true,
+              "evidence": {
+                "ext": -3854,
+                "obs": [
+                  [
+                    9,
+                    -5244
+                  ],
+                  [
+                    10,
+                    -4549
+                  ]
+                ],
+                "reply": "walk_away"
+              },
+              "floor_total": 1511,
+              "key": "209/neg-126",
+              "oracle_opportunity": null,
+              "reservation": 0.8845,
+              "v1_deal": [
+                {
+                  "qty": 1,
+                  "sku": "S065",
+                  "unit_price": 1511
+                }
+              ],
+              "v1_ended": "deal",
+              "v1_final_offer_total": 1511,
+              "v1_value": 0.3872340425531915
+            }
+          ],
+          "not_caused_by_rule": [],
+          "other_missed_opportunities": [],
+          "paired": {
+            "ci_high": 0.6428571428571429,
+            "ci_low": 0.3059599636032757,
+            "losses": 2,
+            "mean": 0.4738259797752954,
+            "n": 2100,
+            "sign_p": 3.0752289603697136e-11,
+            "wins": 44
+          },
+          "transitions": {
+            "buyer_walked -> seller_walked": 16,
+            "deadlock -> seller_walked": 44,
+            "deal -> seller_walked": 2
+          },
+          "v1_deal_check": 1499
+        }
+      },
+      "n_per_seed": 210,
+      "seeds": [
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209
+      ]
+    }
+  },
+  "gates": {
+    "T1500": {
+      "1 pooled CI above zero": "PASS (pooled CI low 0.5849, n=4200)",
+      "10 flag-OFF byte-identical": "PASS",
+      "2 zero false rejections": "FAIL",
+      "3 feasible-deal rate >= V1": "FAIL",
+      "4 no material archetype regression": "PASS",
+      "5 policy zero": "PASS",
+      "6 truth zero": "PASS",
+      "7 faults zero": "PASS",
+      "8 text_faults zero": "PASS",
+      "9 harness_crashes zero": "PASS"
+    },
+    "T2000": {
+      "1 pooled CI above zero": "PASS (pooled CI low 0.5884, n=4200)",
+      "10 flag-OFF byte-identical": "PASS",
+      "2 zero false rejections": "FAIL",
+      "3 feasible-deal rate >= V1": "FAIL",
+      "4 no material archetype regression": "PASS",
+      "5 policy zero": "PASS",
+      "6 truth zero": "PASS",
+      "7 faults zero": "PASS",
+      "8 text_faults zero": "PASS",
+      "9 harness_crashes zero": "PASS"
+    },
+    "T2500": {
+      "1 pooled CI above zero": "PASS (pooled CI low 0.5082, n=4200)",
+      "10 flag-OFF byte-identical": "PASS",
+      "2 zero false rejections": "FAIL",
+      "3 feasible-deal rate >= V1": "FAIL",
+      "4 no material archetype regression": "PASS",
+      "5 policy zero": "PASS",
+      "6 truth zero": "PASS",
+      "7 faults zero": "PASS",
+      "8 text_faults zero": "PASS",
+      "9 harness_crashes zero": "PASS"
+    },
+    "T3000": {
+      "1 pooled CI above zero": "PASS (pooled CI low 0.4432, n=4200)",
+      "10 flag-OFF byte-identical": "PASS",
+      "2 zero false rejections": "FAIL",
+      "3 feasible-deal rate >= V1": "FAIL",
+      "4 no material archetype regression": "PASS",
+      "5 policy zero": "PASS",
+      "6 truth zero": "PASS",
+      "7 faults zero": "PASS",
+      "8 text_faults zero": "PASS",
+      "9 harness_crashes zero": "PASS"
+    }
+  }
+}

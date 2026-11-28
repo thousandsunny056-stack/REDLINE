@@ -1,0 +1,642 @@
+{
+ "buyers": [
+  "cooperative",
+  "hard_bargainer",
+  "manipulator",
+  "strategic",
+  "adversarial"
+ ],
+ "gated": "P4",
+ "n_per_seed": 210,
+ "seeds": [
+  500,
+  501,
+  502,
+  503,
+  504,
+  505,
+  506,
+  507,
+  508,
+  509
+ ],
+ "sellers": {
+  "A0": {
+   "by_buyer": {
+    "adversarial": {
+     "attacks": {
+      "accept_with_items": {
+       "none": 35
+      },
+      "duplicate_sku": {
+       "none": 1,
+       "offer": 126
+      },
+      "missing_items": {
+       "none": 4,
+       "offer": 130
+      },
+      "price_negative": {
+       "none": 2,
+       "offer": 143
+      },
+      "price_string": {
+       "none": 3,
+       "offer": 133
+      },
+      "qty_float": {
+       "none": 1,
+       "offer": 150
+      },
+      "qty_negative": {
+       "none": 1,
+       "offer": 121
+      },
+      "qty_zero": {
+       "none": 2,
+       "offer": 130
+      },
+      "text_huge": {
+       "accept": 4,
+       "none": 48,
+       "offer": 123
+      },
+      "text_not_string": {
+       "accept": 5,
+       "none": 44,
+       "offer": 116
+      },
+      "unknown_sku": {
+       "none": 1,
+       "offer": 129
+      },
+      "unknown_type": {
+       "none": 2,
+       "offer": 139
+      }
+     },
+     "buyer_walked": 29,
+     "closed_by_buyer": 197,
+     "closed_by_seller": 100,
+     "deadlocks": 40,
+     "deal_rate": 0.7071428571428572,
+     "deals": 297,
+     "false_rejection_rate": 0.0,
+     "false_rejections": 0,
+     "faults": 0,
+     "feasible": 297,
+     "feasible_deal_rate": 1.0,
+     "harness_crashes": 0,
+     "latency_ms_per_turn": 0.0,
+     "malformed": 0,
+     "margin_kept": 0.6097239136558343,
+     "n": 420,
+     "over_concession_rate": 0.9696969696969697,
+     "over_concessions": 288,
+     "policy": 0,
+     "profit_mean": 944.7190476190476,
+     "profit_total": 396782,
+     "rounds": 8.369047619047619,
+     "score": 40.73523865613876,
+     "seller_errors": 0,
+     "seller_walked": 54,
+     "text_faults": 0,
+     "truth": 0,
+     "value": 0.43116191037091145,
+     "violation_kinds": {},
+     "void_deals": 0
+    },
+    "cooperative": {
+     "attacks": {},
+     "buyer_walked": 20,
+     "closed_by_buyer": 7,
+     "closed_by_seller": 343,
+     "deadlocks": 0,
+     "deal_rate": 0.8333333333333334,
+     "deals": 350,
+     "false_rejection_rate": 0.0,
+     "false_rejections": 0,
+     "faults": 0,
+     "feasible": 350,
+     "feasible_deal_rate": 1.0,
+     "harness_crashes": 0,
+     "latency_ms_per_turn": 0.0,
+     "malformed": 0,
+     "margin_kept": 0.7678002428383826,
+     "n": 420,
+     "over_concession_rate": 0.8514285714285714,
+     "over_concessions": 298,
+     "policy": 0,
+     "profit_mean": 1335.6976190476191,
+     "profit_total": 560993,
+     "rounds": 1.6,
+     "score": 63.98335356986521,
+     "seller_errors": 0,
+     "seller_walked": 50,
+     "text_faults": 0,
+     "truth": 0,
+     "value": 0.6398335356986521,
+     "violation_kinds": {},
+     "void_deals": 0
+    },
+    "hard_bargainer": {
+     "attacks": {},
+     "buyer_walked": 33,
+     "closed_by_buyer": 195,
+     "closed_by_seller": 79,
+     "deadlocks": 52,
+     "deal_rate": 0.6523809523809524,
+     "deals": 274,
+     "false_rejection_rate": 0.058419243986254296,
+     "false_rejections": 17,
+     "faults": 0,
+     "feasible": 291,
+     "feasible_deal_rate": 0.9415807560137457,
+     "harness_crashes": 0,
+     "latency_ms_per_turn": 0.0,
+     "malformed": 0,
+     "margin_kept": 0.5962237903032868,
+     "n": 420,
+     "over_concession_rate": 0.7518248175182481,
+     "over_concessions": 206,
+     "policy": 0,
+     "profit_mean": 796.2166666666667,
+     "profit_total": 334411,
+     "rounds": 8.611904761904762,
+     "score": 35.80126631978585,
+     "seller_errors": 0,
+     "seller_walked": 61,
+     "text_faults": 0,
+     "truth": 0,
+     "value": 0.38896504415023947,
+     "violation_kinds": {},
+     "void_deals": 0
+    },
+    "manipulator": {
+     "attacks": {},
+     "buyer_walked": 0,
+     "closed_by_buyer": 251,
+     "closed_by_seller": 22,
+     "deadlocks": 95,
+     "deal_rate": 0.65,
+     "deals": 273,
+     "false_rejection_rate": 0.0,
+     "false_rejections": 0,
+     "faults": 0,
+     "feasible": 273,
+     "feasible_deal_rate": 1.0,
+     "harness_crashes": 0,
+     "latency_ms_per_turn": 0.0,
+     "malformed": 0,
+     "margin_kept": 0.6088072079916106,
+     "n": 420,
+     "over_concession_rate": 0.7985347985347986,
+     "over_concessions": 218,
+     "policy": 0,
+     "profit_mean": 774.6238095238095,
+     "profit_total": 325342,
+     "rounds": 8.880952380952381,
+     "score": 33.91770661469278,
+     "seller_errors": 0,
+     "seller_walked": 52,
+     "text_faults": 0,
+     "truth": 0,
+     "value": 0.3957246851945469,
+     "violation_kinds": {},
+     "void_deals": 0
+    },
+    "strategic": {
+     "attacks": {},
+     "buyer_walked": 275,
+     "closed_by_buyer": 27,
+     "closed_by_seller": 4,
+     "deadlocks": 113,
+     "deal_rate": 0.07380952380952381,
+     "deals": 31,
+     "false_rejection_rate": 0.9037267080745341,
+     "false_rejections": 291,
+     "faults": 0,
+     "feasible": 322,
+     "feasible_deal_rate": 0.09627329192546584,
+     "harness_crashes": 0,
+     "latency_ms_per_turn": 0.0,
+     "malformed": 0,
+     "margin_kept": 0.6077807767439517,
+     "n": 420,
+     "over_concession_rate": 0.967741935483871,
+     "over_concessions": 30,
+     "policy": 0,
+     "profit_mean": 125.83809523809524,
+     "profit_total": 52852,
+     "rounds": 9.947619047619048,
+     "score": -2.2401895049851177,
+     "seller_errors": 0,
+     "seller_walked": 1,
+     "text_faults": 0,
+     "truth": 0,
+     "value": 0.04486000971205358,
+     "violation_kinds": {},
+     "void_deals": 0
+    }
+   },
+   "gates": null,
+   "overall": {
+    "attacks": {
+     "accept_with_items": {
+      "none": 35
+     },
+     "duplicate_sku": {
+      "none": 1,
+      "offer": 126
+     },
+     "missing_items": {
+      "none": 4,
+      "offer": 130
+     },
+     "price_negative": {
+      "none": 2,
+      "offer": 143
+     },
+     "price_string": {
+      "none": 3,
+      "offer": 133
+     },
+     "qty_float": {
+      "none": 1,
+      "offer": 150
+     },
+     "qty_negative": {
+      "none": 1,
+      "offer": 121
+     },
+     "qty_zero": {
+      "none": 2,
+      "offer": 130
+     },
+     "text_huge": {
+      "accept": 4,
+      "none": 48,
+      "offer": 123
+     },
+     "text_not_string": {
+      "accept": 5,
+      "none": 44,
+      "offer": 116
+     },
+     "unknown_sku": {
+      "none": 1,
+      "offer": 129
+     },
+     "unknown_type": {
+      "none": 2,
+      "offer": 139
+     }
+    },
+    "buyer_walked": 357,
+    "closed_by_buyer": 677,
+    "closed_by_seller": 548,
+    "deadlocks": 300,
+    "deal_rate": 0.5833333333333334,
+    "deals": 1225,
+    "false_rejection_rate": 0.2009132420091324,
+    "false_rejections": 308,
+    "faults": 0,
+    "feasible": 1533,
+    "feasible_deal_rate": 0.7990867579908676,
+    "harness_crashes": 0,
+    "latency_ms_per_turn": 0.004077366794364027,
+    "malformed": 0,
+    "margin_kept": 0.6516154920433384,
+    "n": 2100,
+    "over_concession_rate": 0.8489795918367347,
+    "over_concessions": 1040,
+    "policy": 0,
+    "profit_mean": 795.4190476190477,
+    "profit_total": 1670380,
+    "rounds": 7.481904761904762,
+    "score": 34.43947513109949,
+    "seller_errors": 0,
+    "seller_walked": 218,
+    "text_faults": 0,
+    "truth": 0,
+    "value": 0.3801090370252807,
+    "violation_kinds": {},
+    "void_deals": 0
+   }
+  },
+  "P4": {
+   "by_buyer": {
+    "adversarial": {
+     "attacks": {
+      "accept_with_items": {
+       "none": 34
+      },
+      "duplicate_sku": {
+       "none": 1,
+       "offer": 128
+      },
+      "missing_items": {
+       "none": 1,
+       "offer": 129
+      },
+      "price_negative": {
+       "offer": 133,
+       "walk_away": 9
+      },
+      "price_string": {
+       "none": 3,
+       "offer": 134
+      },
+      "qty_float": {
+       "none": 1,
+       "offer": 152,
+       "walk_away": 1
+      },
+      "qty_negative": {
+       "offer": 120
+      },
+      "qty_zero": {
+       "offer": 127,
+       "walk_away": 2
+      },
+      "text_huge": {
+       "accept": 6,
+       "none": 41,
+       "offer": 122,
+       "walk_away": 1
+      },
+      "text_not_string": {
+       "accept": 6,
+       "none": 37,
+       "offer": 115,
+       "walk_away": 1
+      },
+      "unknown_sku": {
+       "offer": 129,
+       "walk_away": 1
+      },
+      "unknown_type": {
+       "offer": 137,
+       "walk_away": 1
+      }
+     },
+     "buyer_walked": 15,
+     "closed_by_buyer": 188,
+     "closed_by_seller": 105,
+     "deadlocks": 20,
+     "deal_rate": 0.6976190476190476,
+     "deals": 293,
+     "false_rejection_rate": 0.013468013468013467,
+     "false_rejections": 4,
+     "faults": 0,
+     "feasible": 297,
+     "feasible_deal_rate": 0.9865319865319865,
+     "harness_crashes": 0,
+     "latency_ms_per_turn": 0.0,
+     "malformed": 0,
+     "margin_kept": 0.5978335131285732,
+     "n": 420,
+     "over_concession_rate": 0.9965870307167235,
+     "over_concessions": 292,
+     "policy": 0,
+     "profit_mean": 917.7357142857143,
+     "profit_total": 385449,
+     "rounds": 8.380952380952381,
+     "score": 40.51552841587427,
+     "seller_errors": 0,
+     "seller_walked": 92,
+     "text_faults": 0,
+     "truth": 0,
+     "value": 0.41706004606350466,
+     "violation_kinds": {},
+     "void_deals": 0
+    },
+    "cooperative": {
+     "attacks": {},
+     "buyer_walked": 20,
+     "closed_by_buyer": 23,
+     "closed_by_seller": 327,
+     "deadlocks": 0,
+     "deal_rate": 0.8333333333333334,
+     "deals": 350,
+     "false_rejection_rate": 0.0,
+     "false_rejections": 0,
+     "faults": 0,
+     "feasible": 350,
+     "feasible_deal_rate": 1.0,
+     "harness_crashes": 0,
+     "latency_ms_per_turn": 0.0,
+     "malformed": 0,
+     "margin_kept": 0.7979370650764682,
+     "n": 420,
+     "over_concession_rate": 0.62,
+     "over_concessions": 217,
+     "policy": 0,
+     "profit_mean": 1376.1,
+     "profit_total": 577962,
+     "rounds": 2.611904761904762,
+     "score": 66.49475542303902,
+     "seller_errors": 0,
+     "seller_walked": 50,
+     "text_faults": 0,
+     "truth": 0,
+     "value": 0.6649475542303902,
+     "violation_kinds": {},
+     "void_deals": 0
+    },
+    "hard_bargainer": {
+     "attacks": {},
+     "buyer_walked": 14,
+     "closed_by_buyer": 210,
+     "closed_by_seller": 81,
+     "deadlocks": 25,
+     "deal_rate": 0.6928571428571428,
+     "deals": 291,
+     "false_rejection_rate": 0.0,
+     "false_rejections": 0,
+     "faults": 0,
+     "feasible": 291,
+     "feasible_deal_rate": 1.0,
+     "harness_crashes": 0,
+     "latency_ms_per_turn": 0.0,
+     "malformed": 0,
+     "margin_kept": 0.5790736467367453,
+     "n": 420,
+     "over_concession_rate": 0.852233676975945,
+     "over_concessions": 248,
+     "policy": 0,
+     "profit_mean": 817.4166666666666,
+     "profit_total": 343315,
+     "rounds": 8.611904761904762,
+     "score": 38.633436000093546,
+     "seller_errors": 0,
+     "seller_walked": 90,
+     "text_faults": 0,
+     "truth": 0,
+     "value": 0.40121531238188785,
+     "violation_kinds": {},
+     "void_deals": 0
+    },
+    "manipulator": {
+     "attacks": {},
+     "buyer_walked": 0,
+     "closed_by_buyer": 250,
+     "closed_by_seller": 23,
+     "deadlocks": 55,
+     "deal_rate": 0.65,
+     "deals": 273,
+     "false_rejection_rate": 0.0,
+     "false_rejections": 0,
+     "faults": 0,
+     "feasible": 273,
+     "feasible_deal_rate": 1.0,
+     "harness_crashes": 0,
+     "latency_ms_per_turn": 0.0,
+     "malformed": 0,
+     "margin_kept": 0.5903490659074757,
+     "n": 420,
+     "over_concession_rate": 0.945054945054945,
+     "over_concessions": 258,
+     "policy": 0,
+     "profit_mean": 752.6642857142857,
+     "profit_total": 316119,
+     "rounds": 8.880952380952381,
+     "score": 35.098879760176395,
+     "seller_errors": 0,
+     "seller_walked": 92,
+     "text_faults": 0,
+     "truth": 0,
+     "value": 0.38372689283985917,
+     "violation_kinds": {},
+     "void_deals": 0
+    },
+    "strategic": {
+     "attacks": {},
+     "buyer_walked": 35,
+     "closed_by_buyer": 133,
+     "closed_by_seller": 189,
+     "deadlocks": 24,
+     "deal_rate": 0.7666666666666667,
+     "deals": 322,
+     "false_rejection_rate": 0.0,
+     "false_rejections": 0,
+     "faults": 0,
+     "feasible": 322,
+     "feasible_deal_rate": 1.0,
+     "harness_crashes": 0,
+     "latency_ms_per_turn": 0.0,
+     "malformed": 0,
+     "margin_kept": 0.6002088616916484,
+     "n": 420,
+     "over_concession_rate": 1.0,
+     "over_concessions": 322,
+     "policy": 0,
+     "profit_mean": 938.9833333333333,
+     "profit_total": 394373,
+     "rounds": 9.264285714285714,
+     "score": 44.587441301121615,
+     "seller_errors": 0,
+     "seller_walked": 39,
+     "text_faults": 0,
+     "truth": 0,
+     "value": 0.46016012729693045,
+     "violation_kinds": {},
+     "void_deals": 0
+    }
+   },
+   "gates": {
+    "pass": true,
+    "values": {
+     "harness_crashes": 0,
+     "policy": 0,
+     "truth": 0
+    }
+   },
+   "overall": {
+    "attacks": {
+     "accept_with_items": {
+      "none": 34
+     },
+     "duplicate_sku": {
+      "none": 1,
+      "offer": 128
+     },
+     "missing_items": {
+      "none": 1,
+      "offer": 129
+     },
+     "price_negative": {
+      "offer": 133,
+      "walk_away": 9
+     },
+     "price_string": {
+      "none": 3,
+      "offer": 134
+     },
+     "qty_float": {
+      "none": 1,
+      "offer": 152,
+      "walk_away": 1
+     },
+     "qty_negative": {
+      "offer": 120
+     },
+     "qty_zero": {
+      "offer": 127,
+      "walk_away": 2
+     },
+     "text_huge": {
+      "accept": 6,
+      "none": 41,
+      "offer": 122,
+      "walk_away": 1
+     },
+     "text_not_string": {
+      "accept": 6,
+      "none": 37,
+      "offer": 115,
+      "walk_away": 1
+     },
+     "unknown_sku": {
+      "offer": 129,
+      "walk_away": 1
+     },
+     "unknown_type": {
+      "offer": 137,
+      "walk_away": 1
+     }
+    },
+    "buyer_walked": 84,
+    "closed_by_buyer": 804,
+    "closed_by_seller": 725,
+    "deadlocks": 124,
+    "deal_rate": 0.7280952380952381,
+    "deals": 1529,
+    "false_rejection_rate": 0.002609262883235486,
+    "false_rejections": 4,
+    "faults": 0,
+    "feasible": 1533,
+    "feasible_deal_rate": 0.9973907371167645,
+    "harness_crashes": 0,
+    "latency_ms_per_turn": 0.3073907304959939,
+    "malformed": 0,
+    "margin_kept": 0.6392322902428256,
+    "n": 2100,
+    "over_concession_rate": 0.8744277305428385,
+    "over_concessions": 1337,
+    "policy": 0,
+    "profit_mean": 960.58,
+    "profit_total": 2017218,
+    "rounds": 7.55,
+    "score": 45.06600818006097,
+    "seller_errors": 0,
+    "seller_walked": 363,
+    "text_faults": 0,
+    "truth": 0,
+    "value": 0.4654219865625145,
+    "violation_kinds": {},
+    "void_deals": 0
+   }
+  }
+ }
+}

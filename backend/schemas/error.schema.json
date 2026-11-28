@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Error response (every non-2xx API reply)",
+  "type": "object",
+  "required": ["ok", "error"],
+  "additionalProperties": false,
+  "properties": {
+    "ok": {"const": false},
+    "error": {
+      "type": "object",
+      "required": ["code", "message"],
+      "additionalProperties": false,
+      "properties": {
+        "code": {"enum": ["invalid_request", "invalid_json", "unsupported_media_type", "payload_too_large",
+                           "forbidden_host", "not_found", "method_not_allowed", "unknown_session",
+                           "session_completed", "too_many_sessions", "trace_disabled", "replay_not_found",
+                           "malformed_trace", "internal_error"]},
+        "message": {"type": "string"}
+      }
+    }
+  }
+}

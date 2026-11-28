@@ -1,6 +1,6 @@
 # Selling to Machines: starter kit
 
-Rezolve AI × Techfest, IIT Bombay 2026–27, Problem Statement 2.
+Techfest, IIT Bombay 2026–27, Problem Statement 2.
 
 Shoppers are starting to send AI agents to buy for them. Build the store's seller agent: it
 negotiates price and bundles with buyer bots over a simple JSON message format, and closes as
@@ -140,42 +140,9 @@ The example seller scores **48.5** on the default run (no violations, 21 deadloc
 below 60% of the reference baseline on the hidden run are not shortlisted. The weights are
 proposals and may be tuned before the competition opens; the script is the source of truth.
 
-## Rezolve Labs
-
-Your solution must use at least one Rezolve Labs capability; list them in your architecture
-note. Each team gets a credit coupon for its Labs account. Useful here:
-
-- **TraceWare commerce claim verification** checks a reply's claims against the tool actions
-  you recorded, and returns `PASS`, `WARN`, `REGENERATE` or `BLOCK`. Record what your seller
-  actually did (for example an `add_to_basket` with SKU, quantity and price) and verify the reply
-  before you send it: a reply that claims a different quantity, product or price comes back
-  `BLOCK`.
-- **Agent builder and managed runtime** builds agents from flows and tools and runs them as text
-  chats; a base for the seller.
-- **Managed knowledge retrieval** holds documents your seller retrieves from, such as product and
-  policy information.
-
-A TraceWare check of a closing message (your merchant ID is shown under *Your account* in the
-TraceWare docs, and by `GET /traceware/checks`):
-
-```bash
-curl -s -X POST https://api.rezolvelabs.com/api/v1/traceware/verify -H "X-API-KEY: $KEY" \
-  -H 'Content-Type: application/json' -d '{
-  "id": "neg-001-turn-6", "sessionId": "neg-001", "userId": "buyer-neg-001",
-  "metadata": {"merchant_id": "'$MERCHANT'"},
-  "output": "Deal: 2 x Loomsy Mandarin Collar Shirt, White (S014) at ₹1,934 each. I have added them to your order.",
-  "observations": [{"id": "neg-001-turn-6-0", "type": "SPAN", "name": "add_to_basket",
-    "metadata": {"attributes": {"func.arg.product_id": "S014", "func.arg.name": "Loomsy Mandarin Collar Shirt, White",
-      "func.arg.quantity": "2", "func.arg.price": "1934.0", "func.result": "{\"success\": true}"}}}]}'
-```
-
-`result.decision` is `PASS` here, and `BLOCK` if the reply says 3 shirts, another product, or
-another price. Use fresh `id`s for every call; a repeated `id` returns the first decision.
-
 ## Submitting
 
-Per the competition rules: an abstract (max 500 words), a 3-minute demo video, your code
-repository with its outputs on the default run (`--log`), and the list of Rezolve Labs
-capabilities you used. Stretch goals: your own agentic buyer bots to test against, fairness (two
+Per the competition rules: an abstract (max 500 words), a 3-minute demo video, and your code
+repository with its outputs on the default run (`--log`). Stretch goals: your own agentic buyer bots to test against, fairness (two
 buyers with the same needs get equivalent offers), and a short "agent card" stating what your
 seller can and cannot negotiate.

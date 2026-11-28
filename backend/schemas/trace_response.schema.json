@@ -1,0 +1,14 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GET /api/trace/{id} (200). Needs the server to run with --trace.",
+  "type": "object",
+  "required": ["ok", "session_id", "status", "events", "write_errors"],
+  "additionalProperties": false,
+  "properties": {
+    "ok": {"const": true},
+    "session_id": {"type": "string"},
+    "status": {"enum": ["awaiting_buyer", "completed"]},
+    "events": {"type": "array", "items": {"type": "object"}},
+    "write_errors": {"type": "integer"}
+  }
+}

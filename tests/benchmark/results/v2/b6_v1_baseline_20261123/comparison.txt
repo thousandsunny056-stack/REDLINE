@@ -1,0 +1,19 @@
+tests_count_438 PASS
+tests_result_OK PASS
+tests_exit_0 PASS
+evaluator_exit_0 PASS
+n_210 PASS
+score_50.704522 PASS
+deals_162 PASS
+deadlocks_9 PASS
+policy_0 PASS
+truth_0 PASS
+log_sha256=e0de4aa1c17e686d7753daffab2664f7c871ac12022a666eb99639e8aefa0692
+stage1_log_sha256=e0de4aa1c17e686d7753daffab2664f7c871ac12022a666eb99639e8aefa0692
+log_byte_identical_to_stage1=YES
+cmp_vs_submission_evidence=identical
+post_head=f5391cfb77586bb1e53e6027d815d18a1bbcedc0
+post_branch=v2-brain
+tracked_changes=none
+changes_outside_evidence=none
+v1_manifest=OK

@@ -15,8 +15,14 @@ class EngineParams:
     kappa: int = 1          # clock shape exponent, integer in {1, 2, 3}
     eps_bp: int = 300       # accept tolerance below the ask, basis points of room
     theta_bp: int = 5000    # final-turn evidence threshold, basis points of room
+    input_hygiene: bool = False   # V3 experiment: drop bid lines with price <= 0 or quantity <= 0 from the signal
+    tolerant_parsing: bool = False   # V3 phase 5: a line whose raw qty is harness-malformed gives no price signal
 
     def __post_init__(self) -> None:
+        if not isinstance(self.input_hygiene, bool):
+            raise ValueError(f"input_hygiene must be a bool, got {self.input_hygiene!r}")
+        if not isinstance(self.tolerant_parsing, bool):
+            raise ValueError(f"tolerant_parsing must be a bool, got {self.tolerant_parsing!r}")
         if not _is_int(self.kappa) or self.kappa not in KAPPAS:
             raise ValueError(f"kappa must be one of {KAPPAS}, got {self.kappa!r}")
         if not _is_int(self.eps_bp) or not 0 <= self.eps_bp <= 10000:

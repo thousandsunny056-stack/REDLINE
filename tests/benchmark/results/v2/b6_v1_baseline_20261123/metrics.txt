@@ -1,0 +1,10 @@
+n=210
+deals=162
+feasible=162
+deadlocks=9
+policy=0
+truth=0
+seller_walked=27
+buyer_walked=12
+score_repr=50.70452247758247
+score_6dp=50.704522

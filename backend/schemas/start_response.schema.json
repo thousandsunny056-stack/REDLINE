@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "POST /api/start (201). The request body is {}.",
+  "type": "object",
+  "required": ["ok", "session_id", "status", "max_rounds", "trace_enabled", "catalogue"],
+  "additionalProperties": false,
+  "properties": {
+    "ok": {"const": true},
+    "session_id": {"type": "string"},
+    "status": {"const": "awaiting_buyer"},
+    "max_rounds": {"type": "integer"},
+    "trace_enabled": {"type": "boolean"},
+    "catalogue": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["sku", "name", "category", "brand", "price", "stock"],
+        "additionalProperties": false,
+        "properties": {
+          "sku": {"type": "string"},
+          "name": {"type": "string"},
+          "category": {"type": "string"},
+          "brand": {"type": "string"},
+          "price": {"type": "integer"},
+          "stock": {"type": "integer"}
+        }
+      }
+    }
+  }
+}

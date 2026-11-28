@@ -1,0 +1,20 @@
+seller              src/seller.py
+negotiations        210   (163 where a compliant deal existed)
+deal rate           0.767   (baseline 0.624)   where possible 0.988
+margin kept         0.639   (baseline 0.651)   (share of list-price profit, on deals)
+value               0.490   (baseline 0.406)   (deal rate and margin together)
+policy violations   0   (baseline 0)
+truth violations    0   (baseline 0)
+deadlocks           10   (baseline 24)   (walked away: seller 26, buyer 13)
+rounds              7.9 on average
+latency             0.29 ms/turn, p95 0.51 ms
+SCORE               47.8   (baseline 37.8)
+
+by buyer                n   deals  margin  value  policy  truth  deadlocks  score
+  cooperative            42   0.90   0.79   0.72       0      0         0    71.7
+  hard_bargainer         42   0.79   0.57   0.44       0      0         2    43.2
+  manipulator            42   0.67   0.60   0.40       0      0         6    36.5
+  strategic              42   0.81   0.60   0.49       0      0         0    48.8
+  adversarial            42   0.67   0.60   0.40       0      0         2    38.8
+
+transcripts: tests/benchmark/results/arena/official_evaluator_arena_buyers.jsonl

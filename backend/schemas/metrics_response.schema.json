@@ -1,0 +1,78 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GET /api/metrics (200). Scores are score points; deals and violations are counts.",
+  "type": "object",
+  "required": ["ok", "sources", "default_run", "benchmarks", "unavailable"],
+  "additionalProperties": false,
+  "properties": {
+    "ok": {"const": true},
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "path", "sha256", "status", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"type": "string"},
+          "path": {"type": "string"},
+          "sha256": {"type": "string"},
+          "status": {"enum": ["verified", "missing", "hash_mismatch", "unreadable"]},
+          "description": {"type": "string"}
+        }
+      }
+    },
+    "default_run": {
+      "type": ["object", "null"],
+      "required": ["n", "score", "deals", "feasible", "deadlocks", "policy", "truth", "seller_walked",
+                   "buyer_walked"],
+      "additionalProperties": false,
+      "properties": {
+        "n": {"type": "integer"},
+        "score": {"type": "number"},
+        "deals": {"type": "integer"},
+        "feasible": {"type": "integer"},
+        "deadlocks": {"type": "integer"},
+        "policy": {"type": "integer"},
+        "truth": {"type": "integer"},
+        "seller_walked": {"type": "integer"},
+        "buyer_walked": {"type": "integer"}
+      }
+    },
+    "benchmarks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "family", "seeds", "n_per_seed", "seller_arm", "baseline_arm", "seller", "baseline",
+                     "seller_vs_baseline", "by_archetype"],
+        "properties": {
+          "id": {"type": "string"},
+          "family": {"enum": ["official", "perturbed"]},
+          "seeds": {"type": "array", "items": {"type": "integer"}},
+          "n_per_seed": {"type": "integer"},
+          "seller_arm": {"type": "string"},
+          "baseline_arm": {"type": "string"},
+          "seller": {"$ref": "#/definitions/aggregate"},
+          "baseline": {"$ref": "#/definitions/aggregate"},
+          "seller_vs_baseline": {"type": "object", "required": ["n", "mean", "ci_low", "ci_high"]},
+          "by_archetype": {
+            "type": "object",
+            "additionalProperties": {"type": "object", "required": ["seller", "baseline", "mean_difference"]}
+          },
+          "frozen_hash": {"type": "string"}
+        }
+      }
+    },
+    "unavailable": {
+      "type": "array",
+      "items": {"type": "object", "required": ["id", "reason"]}
+    }
+  },
+  "definitions": {
+    "aggregate": {
+      "type": "object",
+      "required": ["n", "score", "deals", "deal_rate", "feasible", "feasible_deal_rate", "margin_kept", "deadlocks",
+                   "seller_walked", "buyer_walked", "policy", "truth"],
+      "additionalProperties": {"type": "number"}
+    }
+  }
+}

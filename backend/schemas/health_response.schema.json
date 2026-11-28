@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GET /api/health",
+  "type": "object",
+  "required": ["ok", "status", "engine", "params", "engine_source_sha256", "trace_enabled", "sessions",
+               "frontend_present"],
+  "additionalProperties": false,
+  "properties": {
+    "ok": {"const": true},
+    "status": {"const": "ok"},
+    "engine": {"const": "V1"},
+    "params": {
+      "type": "object",
+      "required": ["kappa", "eps_bp", "theta_bp", "input_hygiene", "tolerant_parsing"],
+      "properties": {
+        "kappa": {"type": "integer"},
+        "eps_bp": {"type": "integer"},
+        "theta_bp": {"type": "integer"},
+        "input_hygiene": {"type": "boolean"},
+        "tolerant_parsing": {"type": "boolean"}
+      }
+    },
+    "engine_source_sha256": {"type": "string"},
+    "trace_enabled": {"type": "boolean"},
+    "sessions": {"type": "integer"},
+    "frontend_present": {"type": "boolean"}
+  }
+}
