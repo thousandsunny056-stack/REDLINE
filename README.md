@@ -103,7 +103,7 @@ basket, offers never rise, and ordinary counter-offers fall by at least ₹1 unt
 Acceptance is attempted when the bid position is at least $A_t-\varepsilon$.
 
 The shipped seller uses $\kappa=1$, $\varepsilon=4000$ and $\theta=5000$. In the final-turn evidence rule, it walks
-away only if the buyer's last two bids for the same basket project to a position below $-\theta$ at round $n$;
+away only if the buyer's last two bids for the same basket project to a position below $-\theta$ at round $n+1$;
 otherwise it offers the floor. The competition policy sets $n=10$, $d=0.25$ and the category margins.
 
 Decisions use the structured items only, not the buyer's free text. No LLM, network call or randomness is
